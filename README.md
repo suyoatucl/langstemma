@@ -479,7 +479,7 @@ The manifest also lists the CLDF release `lexibank/polyglottaafricana` v2.2 (Koe
 
 To cite the method, the toolkit or the case studies, please cite this release:
 
-> Quan, Siyang. 2026. *langstemma: textual criticism for reused language datasets*. Version 0.1.0. Software. `<PUBLIC REPOSITORY URL>`. DOI: `<DOI>`.
+> Quan, Siyang. 2026. *langstemma: textual criticism for reused language datasets*. Version 0.1.0. Software. https://github.com/suyoatucl/langstemma. DOI: 10.5281/zenodo.24706338.
 
 `CITATION.cff` gives the same reference in machine-readable form.
 

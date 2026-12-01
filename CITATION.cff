@@ -12,9 +12,8 @@ authors:
     given-names: "Siyang"
     orcid: "https://orcid.org/0000-0003-1018-423X"
     affiliation: "King's College London; National University of Singapore"
-# To be completed when the public repository and its DOI exist:
-# repository-code: "<PUBLIC REPOSITORY URL>"
-# doi: "<DOI>"
+repository-code: https://github.com/suyoatucl/langstemma"
+doi: "10.5281/zenodo.24706338"
 keywords:
   - textual criticism
   - stemmatology
