@@ -1,0 +1,164 @@
+# Conventions of the transcriber of the nine ASJP lists (Qibin Ran).
+#
+# Status: candidate entries come from
+# `langstemma check cases/liu2007 --collation liusinitic-asjp --induce 2`
+# (4 November 2026), which traces each residual difference back to the
+# upstream segment. Proposed entries come from the first pass of the
+# apparatus (4 November 2026) and are not used until accepted. The author
+# reviews all entries in the review workbook; final runs use accepted
+# entries only (`--accepted-only`). `evidence` gives the count at the time
+# the entry was written.
+
+transcriber: Qibin Ran
+classes:
+  W: e3auoE
+  X: ie3aoE
+  L: pbmfv
+class_notes:
+  W: vowels other than i
+  X: vowels other than u
+  L: labial consonants
+rewrites:
+- rule: y > i / _ {W}
+  status: accepted
+  evidence: 'y written i before a vowel other than i: Beijing 4, Harbin 4, Jixi 5, Suzhou 3, Nanchang
+    3, Loudi 2, after post-consonantal glides were already covered'
+  note: Palatal glide written as the vowel i; [ɥ] is covered because the preset writes it y.
+  reviewed: Siyang Quan, 2026-11-28
+- rule: w > u / _ {X}
+  status: accepted
+  evidence: 'w written u: Beijing 3, Harbin 3, Guilin 2'
+  note: Labio-velar glide written as the vowel u.
+  reviewed: Siyang Quan, 2026-11-28
+- rule: y > i / _ i
+  scope:
+  - suzhou
+  status: rejected
+  evidence: Suzhou 4 (ALL, SMOKE, HEAR, SEE)
+  note: Glide before i written i, so yi becomes ii.
+  reviewed: 'Siyang Quan, 2026-11-28: In the archetype, the jɪ form in A (Suzhou) is originally written as iɪ,
+    so B''s form is correct, the error is A''s.'
+- rule: 'i > yi / # _ {W}'
+  scope:
+  - wenzhou
+  status: rejected
+  evidence: Wenzhou 2 (SWIM, CLOUD)
+  note: Initial glide written yi. Applies after the general glide rule.
+  reviewed: 'Siyang Quan, 2026-11-28: Confirmed on 28 November 2026: rejected. A''s Form writes jieu (SWIM) and
+    jyoŋ (CLOUD), and the editors'' rules glide-ji and glide-jy drop the vowel in the Segments; B follows
+    the Form. B writes ONE as iai, as the Form does.'
+- rule: '5 > 5i / _ #'
+  scope:
+  - suzhou
+  status: rejected
+  evidence: Suzhou 1 (EAR)
+  note: Syllabic palatal nasal written with a vowel. Weak evidence.
+  reviewed: 'Siyang Quan, 2026-11-28: In the archetype, Suzhou (EAR) is originally written as ȵi²³¹⁻²².'
+- rule: 'v > vu / # _ #'
+  scope:
+  - wenzhou
+  status: rejected
+  evidence: Wenzhou 1 (RAIN)
+  note: Syllabic v written vu. Weak evidence.
+  reviewed: 'Siyang Quan, 2026-11-28: In the archetype, Wenzhou (RAIN) is originally written as vu²⁴.'
+- rule: o > uo / {L} _
+  scope:
+  - beijing
+  status: accepted
+  evidence: Beijing 1 (NECK)
+  note: o after a labial written uo. Weak evidence.
+  reviewed: Siyang Quan, 2026-11-28
+overrides:
+- grapheme: ɿ
+  out: i
+  status: accepted
+  note: Apical vowel written i.
+  reviewed: Siyang Quan, 2026-11-28
+- grapheme: ʅ
+  out: i
+  status: accepted
+  note: Apical vowel written i.
+  reviewed: Siyang Quan, 2026-11-28
+- grapheme: ʯ
+  out: u
+  scope:
+  - suzhou
+  status: accepted
+  evidence: Suzhou 5 (mouth, tree, water)
+  note: Rounded apical vowel written u.
+  reviewed: Siyang Quan, 2026-11-28
+- kind: vowel
+  all:
+  - open
+  - back
+  - unrounded
+  out: a
+  scope:
+  - beijing
+  status: accepted
+  evidence: Beijing [ɑ] 9, [ɑu] 4
+  note: 'Open back [ɑ] written a in Beijing; the published table puts it under o. A revision after ASJP
+    v19: v19 writes o, as the table does (NIGHT, SUN, HORN, BREAST; collation asjp-v19-to-v21). The rule
+    also covers THAT and BIG, but there the book prints ᴀ (the open central vowel) and A''s Form has ɑ by
+    error; B''s a there follows the table, and the review codes both rows TY.'
+  reviewed: Siyang Quan, 2026-11-28
+- grapheme: ɑ̃
+  out: a*
+  scope:
+  - suzhou
+  status: accepted
+  evidence: Suzhou 3. Jixi writes [ɑ̃] as o* 14 times and as a* twice, so Jixi follows the table.
+  note: Nasal [ɑ̃] written a*, while oral [ɑ] follows the table (o) in Suzhou.
+  reviewed: Siyang Quan, 2026-11-28
+- grapheme: ou
+  out: 3u
+  scope:
+  - beijing
+  - harbin
+  status: accepted
+  evidence: Beijing 5, Harbin 6
+  note: Diphthong [ou] written 3u.
+  reviewed: Siyang Quan, 2026-11-28
+- grapheme: e̞
+  out: E
+  scope:
+  - suzhou
+  status: accepted
+  evidence: Suzhou 8
+  note: Mid front vowel written E.
+  reviewed: Siyang Quan, 2026-11-28
+- grapheme: ə
+  out: E
+  scope:
+  - nanchang
+  status: rejected
+  evidence: Nanchang 2 (tongue, louse)
+  note: Schwa written E in Nanchang. Weak evidence.
+  reviewed: 'Siyang Quan, 2026-11-28: In the archetype, Nanchang (tongue) is originally written as sɛt²¹_ tʰɛu⁰,
+    and Nanchang (louse) is originally written as sɛt⁵.'
+- grapheme: dz
+  out: dz
+  scope:
+  - loudi
+  status: accepted
+  evidence: Loudi 2 (tooth, name)
+  note: 'Voiced affricate written as two symbols; the published table writes c. Weak evidence. A revision
+    after ASJP v19: v19 writes c, as the table does (TOOTH, NAME; collation asjp-v19-to-v21).'
+  reviewed: Siyang Quan, 2026-11-28
+- grapheme: ẽ
+  out: e*i
+  scope:
+  - jixi
+  status: rejected
+  evidence: Jixi 2 (COLD, ROUND)
+  note: Nasal [ẽ] written e*i.
+  reviewed: 'Siyang Quan, 2026-11-28: B writes ẽ as e*i in COLD and ROUND, but as e* in EAR, HEAR and v19''s
+    SEE.'
+- grapheme: ou
+  out: 3u
+  scope:
+  - guilin
+  status: accepted
+  evidence: Guilin 1 (HAND)
+  note: Extends the Beijing and Harbin convention to Guilin. Weak evidence.
+  reviewed: Siyang Quan, 2026-11-28

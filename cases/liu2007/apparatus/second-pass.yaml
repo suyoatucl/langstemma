@@ -1,0 +1,583 @@
+# Second pass of the critical apparatus for the liu2007 case.
+#
+# Coder: Siyang Quan (the author), who completes the second pass and then 
+# reviews every entry in the review workbook. The template for this document
+# was prepared by DeepSeek-V4-Pro. The first pass (first-pass.yaml) is kept 
+# as it was. This file holds what changed after the author independently 
+# completed the coding process and subsequently checked the printed book 
+# (archetype/sample.csv, 67 loci in the first two rounds):
+#
+# - first-pass entries at checked loci, revised: status "revised"; the
+#   apparatus keeps the first-pass type in prior_type, so the effect of the
+#   check can be counted;
+# - the variants of the new collation archetype-liusinitic (book to
+#   liusinitic's Form), coded here for the first time: status "first-pass".
+#   Six more were added on 28 November 2026, for the loci checked during
+#   the review (third round); the author recorded them as reviewed.
+#   Three more followed the same day, for the last Beijing forms.
+#
+# Each entry gives a type, "departs" (which side departs from the book:
+# upstream, downstream or both), the basis and the reasons.
+# Facets not given take the defaults of the type (docs/typology.md).
+# Witness A is lexibank/liusinitic v1.4; witness B is the ASJP Database
+# (lexibank/asjp v21.1; v19 for the earlier state). Pages are those of the
+# book (Liu, Wang and Bai 2007).
+
+coder: Siyang Quan (second pass)
+date: 2026-11-17
+
+entries:
+
+  # ======================================================================
+  # liusinitic-asjp: A's Segments stand in for the book; B is ASJP.
+  # ======================================================================
+
+  # ---------------------------------------------------------------- Beijing
+  liu2007:liusinitic-asjp:beijing:962:
+    type: EM
+    departs: downstream
+    basis: archetype
+    rationale: "人 in 女人: the book prints ʐɛn³⁵ (p. 76), and A copies it. A writes 人 as ʐən in 男人, so the book is probably inconsistent here. B writes Z3n: its transcriber normalised the vowel."
+  liu2007:liusinitic-asjp:beijing:1205:
+    type: MO
+    departs: downstream
+    basis: archetype, asjp-v19
+    rationale: "The book prints 舌 ʂɤ³⁵ alone (p. 87), as A has. B adds the suffix 头 (So th3u). A revision after ASJP v19: v19 has So."
+  liu2007:liusinitic-asjp:beijing:1228:
+    type: MO
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 土地 tʰu²¹³⁻²¹ ti⁵¹ (p. 101), as A has. B has 土 alone (thu). ASJP v19 does not have this item."
+  liu2007:liusinitic-asjp:beijing:1247:
+    type: MO
+    departs: downstream
+    basis: archetype, asjp-v19
+    rationale: "The book prints 耳 ər²¹⁴ alone (p. 46), as A's Form has. B has 耳朵 (er tuo). A revision after ASJP v19: v19 has er. A's Segments drop the r of erhua (type UL), so the projection gives 3."
+  liu2007:liusinitic-asjp:beijing:1251:
+    type: EM
+    departs: downstream
+    basis: archetype
+    rationale: "肚子: the book prints tu⁵¹ tsʰɿ⁰ (p. 44), with an aspirated 子, and A copies it. 子 is unaspirated, so the book is probably in error (the author's note). B writes ci, the usual reading."
+  liu2007:liusinitic-asjp:beijing:1335:
+    type: EM
+    departs: downstream
+    basis: archetype
+    rationale: "白: the book prints pɛ³⁵ (p. 32), and A copies it. The usual Beijing reading is pai³⁵, which B has. The author takes the book's reading as an error."
+  liu2007:liusinitic-asjp:beijing:1392:
+    type: MO
+    departs: downstream
+    basis: archetype, asjp-v19
+    rationale: "The book prints 虱 ʂʅ⁵⁵ alone (p. 88), as A has. B has 虱子 (Si ci). A revision after ASJP v19: v19 has Si."
+  liu2007:liusinitic-asjp:beijing:1439:
+    type: LX
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 游水 iou³⁵ ʂuei²¹³ (p. 117), as A has. B has 游泳 (i3u i3N), another word."
+
+  # ----------------------------------------------------------------- Guilin
+  liu2007:liusinitic-asjp:guilin:227:
+    type: TY
+    departs: upstream
+    basis: archetype
+    rationale: "鱼: the book prints ŋ̍²³ tsɿ⁰ te³³ (p. 118), and B has n ci te. A's Form moves the t of 子 into the first syllable (ŋ̍t²³ sɿ⁰), and the Segments keep it. The error is A's (see archetype-liusinitic). The author notes that the characters may be 鱼子崽."
+  liu2007:liusinitic-asjp:guilin:1215:
+    type: TY
+    departs: upstream
+    basis: archetype
+    rationale: "你: the book prints li²³ (p. 75), and B has li. A has lio²³ in both layers. The error is A's (see archetype-liusinitic)."
+  liu2007:liusinitic-asjp:guilin:1221:
+    type: CV
+    greg: substantive
+    departs: upstream
+    basis: archetype
+    rationale: "孔: the book prints kʰɤŋ²³⁻³³ (p. 33), and B has khoN. A has kʰɤn. A's Form writes the book's ɤŋ as ɤn in all 11 Guilin forms that have it, a habit of the digitisation (see archetype-liusinitic)."
+  liu2007:liusinitic-asjp:guilin:1224:
+    type: TY
+    departs: upstream
+    basis: archetype
+    rationale: "肝: the book prints kuã⁴² (p. 50), and B has kua*. A has kuɑ⁴², without the tilde. The error is A's (see archetype-liusinitic)."
+
+  # ------------------------------------------------------------------- Jixi
+  liu2007:liusinitic-asjp:jixi:72:
+    type: LX
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 爪子 tsɤ²¹³ tsɿ⁰ (p. 129), as A has. B has Cio7 co, another word or compound."
+  liu2007:liusinitic-asjp:jixi:78:
+    type: MO
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 那 na³¹ (p. 73), as A has. B has no k3, 那 with the classifier 个, and o for a. ASJP v19 does not have this item."
+  liu2007:liusinitic-asjp:jixi:98:
+    type: MP
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 全部 tɕʰyẽ⁴⁴⁻³⁵ pʰu³¹ (p. 80), as A has. B's t3 equals the expected reading of MANY (多 tɵ), and ALL and MANY are neighbours in B's list (items 9 and 10). The book gives no other word for ALL, so a row slip in B is the likely cause."
+  liu2007:liusinitic-asjp:jixi:671:
+    type: MO
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 沙子 so⁵⁵ tsɿ⁰ (p. 85), as A has. B has 沙 without 子 (so). B's so also equals MOUNTAIN 山, but only because the code merges ɔ and o, so the match is polygenetic. ASJP v19 does not have this item."
+  liu2007:liusinitic-asjp:jixi:962:
+    type: LX
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 女仂 ȵy²¹³ nɤ⁰ (p. 76), as A has. B has 5i io*, that is 女人: a different second morpheme."
+  liu2007:liusinitic-asjp:jixi:1040:
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 头毛 tʰi⁴⁴ mɤ⁴⁴ and 头发 tʰi⁴⁴⁻³⁵ faʔ³²_ (p. 101), as A has. B's HAIR is thi f, a truncated 头发. B's HEAD has thi fo7 / thi mo, the two words for hair (see HEAD)."
+  liu2007:liusinitic-asjp:jixi:1203:
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "长: the book prints the aspirated tɕʰiõ⁴⁴ (p. 36), as A has. B writes Cio* without h."
+  liu2007:liusinitic-asjp:jixi:1214:
+    type: MO
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 尔 n̩²¹³ (p. 125), as A's Form has. B has n k3, 尔 with the classifier 个. A's Segments split n̩ into n n̩ (type IN on liusinitic-form-to-segments). ASJP v19 does not have this item."
+  liu2007:liusinitic-asjp:jixi:1236:
+    type: LX
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints ɕieʔ³²_ mɤ²¹³ (p. 89), as A has. B has mo7 no, another word for WHAT."
+  liu2007:liusinitic-asjp:jixi:1251:
+    type: LX
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 肚子 tʰu²¹³ tsɿ⁰ (p. 44), as A has. B has vi, probably 胃 'stomach'."
+  liu2007:liusinitic-asjp:jixi:1256:
+    type: MP
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 头 tʰi⁴⁴ (p. 100), as A has. B's HEAD has thi fo7 / thi mo, which match the two words for HAIR in the book (头发, 头毛). HAIR and HEAD are neighbours in B's list (items 37 and 38): a row slip in B."
+  liu2007:liusinitic-asjp:jixi:1335:
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "白: the book prints pʰaʔ³²_ (p. 32), as A has (pʰaʔ³²*). B writes pho7, with o for a. One instance: B's error."
+  liu2007:liusinitic-asjp:jixi:1343:
+    type: SL
+    departs: both
+    basis: archetype, asjp-v19
+    rationale: "The book prints 太阳 tʰɔ³⁵⁻⁵³ iõ⁴⁴ (p. 98). B's third form, tho io*, agrees with it; B also gives 5ie7 thi and 5ie7 thi khuo* (v19 already has two forms). A has iɔ without the tilde: A's error (see archetype-liusinitic)."
+  liu2007:liusinitic-asjp:jixi:1394:
+    type: MO
+    departs: downstream
+    basis: archetype, asjp-v19
+    rationale: "The book prints 骨 kuɤʔ³²_ alone (p. 52), as A has. B has 骨头 (kuo7 thi). A revision after ASJP v19: v19 has kuo7."
+  liu2007:liusinitic-asjp:jixi:1403:
+    type: MP
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 咬 ŋɤ²¹³ (p. 115), as A has. B's Chie7 equals the expected reading of EAT (吃), and EAT and BITE are neighbours in B's list (items 55 and 56): a row slip in B."
+  liu2007:liusinitic-asjp:jixi:1409:
+    type: MO
+    departs: downstream
+    basis: archetype, asjp-v19
+    rationale: "The book prints 看见 kʰɔ³⁵⁻⁵³ tɕiẽ³⁵ (p. 66). B has 看 alone (kho). A revision after ASJP v19: v19 has kho Cie*, which keeps the nasal vowel of the book. A's Form writes tɕie without the tilde: A's error (see archetype-liusinitic)."
+  liu2007:liusinitic-asjp:jixi:1416:
+    type: LX
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 跪 kʰui²¹³ under SIT (p. 132), as A has. B has ch3, probably 坐. B chose another word. Whether 跪 is the Jixi word for 'sit' is a question about the book's own data."
+  liu2007:liusinitic-asjp:jixi:1430:
+    type: NT
+    departs: both
+    basis: archetype
+    rationale: "星星: the book prints ɕiɑ̃⁵⁵ ɕiɑ̃⁵⁵ (p. 111). B writes ɑ̃ as a* (Sia* Sia*), against its usual o* in Jixi (see FULL), and adds a second form, the*i Sia*. A's second syllable lacks the tilde: A's error (see archetype-liusinitic)."
+  liu2007:liusinitic-asjp:jixi:1585:
+    type: MO
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 睏 kʰuɑ̃³⁵ alone (p. 94), as A has. B has 睏觉 (khuo* ko). ASJP v19 does not have this item."
+  liu2007:liusinitic-asjp:jixi:3626:
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "晓得: the book prints ɕie²¹³⁻³¹ tie⁴⁴ (p. 126), as A has. B ends with a glottal stop (tie7). One instance: B's error."
+
+  # ------------------------------------------------------------------ Loudi
+  liu2007:liusinitic-asjp:loudi:1392:
+    type: TY
+    departs: both
+    basis: archetype
+    rationale: "虱婆子: the book prints ɕe¹³ bu¹³⁻³³ tsɿ⁰ (p. 88). A writes sɿ for tsɿ: A's error (see archetype-liusinitic); B's ci agrees with the book. B writes ɕe as se, though it writes ɕ as S elsewhere in Loudi (TONGUE Sie ci), and adds the shorter form se bu."
+  liu2007:liusinitic-asjp:loudi:1408:
+    type: TY
+    cause: unknown
+    departs: upstream
+    basis: archetype
+    rationale: "见: the book prints tɕĩ³⁵⁻⁵ (p. 100), and B has Ci*. A has tɕiæ in both forms with 见 (HEAR, SEE), so A's editors may have taken the reading from elsewhere. The first pass took B's Ci* for a habit; the book shows that the difference is A's (see archetype-liusinitic)."
+  liu2007:liusinitic-asjp:loudi:1409:
+    type: TY
+    cause: unknown
+    departs: upstream
+    basis: archetype
+    rationale: "见: the book prints tɕĩ³⁵⁻⁵ (p. 66), and B has Ci*. A has tɕiæ, as in HEAR. The difference is A's (see archetype-liusinitic)."
+
+  # ---------------------------------------------------------------- Meixian
+  liu2007:liusinitic-asjp:meixian:1224:
+    type: TY
+    departs: upstream
+    basis: archetype
+    rationale: "肝: the book prints kon³³ (p. 50), and B has kon. A has lon³³. The error is A's (see archetype-liusinitic)."
+
+  # --------------------------------------------------------------- Nanchang
+  liu2007:liusinitic-asjp:nanchang:1277:
+    type: TY
+    departs: upstream
+    basis: archetype
+    rationale: "手: the book prints ɕɨu²¹³ (p. 90). B writes S3u, with 3 for the central vowel ɨ, as the ASJP table does. A has ɕiu. The error is A's (see archetype-liusinitic)."
+  liu2007:liusinitic-asjp:nanchang:1380:
+    type: TY
+    departs: upstream
+    basis: archetype
+    rationale: "牙: the book prints ŋa⁴⁵ tsɿ⁰ (p. 113), and B has Na ci. A has ŋo⁴⁵. The error is A's (see archetype-liusinitic). A's character column gives 齒 for the syllable tsɿ⁰, which reads like 子."
+
+  # ----------------------------------------------------------------- Suzhou
+  liu2007:liusinitic-asjp:suzhou:670:
+    type: NT
+    departs: downstream
+    basis: archetype
+    rationale: "根: the book prints kən⁴⁴ (p. 51), as A has. B writes k3N, with N for the coda n: a notation difference."
+  liu2007:liusinitic-asjp:suzhou:1286:
+    type: NT
+    departs: downstream
+    basis: archetype
+    rationale: "热: the book prints ȵiɛʔ²³_ (p. 80), as A has (ȵiɛʔ²³*). B writes 5i37, with 3 for ɛ: a notation difference."
+  liu2007:liusinitic-asjp:suzhou:1287:
+    type: TY
+    departs: upstream
+    basis: archetype
+    rationale: "冷: the book prints lã²³¹ (p. 69), and B has la*. A has la²³¹, without the tilde. The error is A's (see archetype-liusinitic)."
+  liu2007:liusinitic-asjp:suzhou:1409:
+    type: TY
+    cause: unknown
+    departs: downstream
+    basis: archetype, asjp-v19
+    rationale: "看见: the book prints køʰ⁵²⁻⁴⁴ tɕiɪ⁴¹²⁻²¹ (p. 66), with the aspiration mark after the vowel, probably a misprint (the author's note). A's Form copies it; A's Segments move the mark to the consonant (kʰ ø; type EM on liusinitic-form-to-segments). ASJP v19 has khe Cii, so B's transcriber made the same correction. v21.1 has ke: the h was lost in the revision after v19."
+
+  # ---------------------------------------------------------------- Wenzhou
+  liu2007:liusinitic-asjp:wenzhou:1233:
+    type: EM
+    departs: upstream
+    basis: archetype
+    rationale: "黄昏: the book prints ɦa³⁴¹⁻³³ ɕy⁴⁴⁻²² (p. 104), and B has ha Si. A's Form drops the vowel (ɦ³⁴¹⁻³³), and A's Segments replace the syllable with ɦ w ɔ, which the book does not print. The difference on this edge is the editors' emendation (see liusinitic-form-to-segments)."
+  liu2007:liusinitic-asjp:wenzhou:1395:
+    type: MP
+    departs: downstream
+    basis: archetype
+    rationale: "The book prints 圆 jy³⁴¹ (p. 120), as A has. B's ROUND yi bu equals B's ALL (全部). In Wenzhou 圆 and 全 are homophones, so the transcriber may have taken the entry for 全部. The two items are not neighbours in B's list (98 and 9)."
+  liu2007:liusinitic-asjp:wenzhou:1446:
+    type: TY
+    departs: upstream
+    basis: archetype
+    rationale: "来 in 走来: the book prints le⁰ (p. 68), and B has le. A has lo⁰. The error is A's (see archetype-liusinitic)."
+
+  # ======================================================================
+  # liusinitic-form-to-segments: inside A, from the Form to the Segments.
+  # ======================================================================
+
+  liu2007:liusinitic-form-to-segments:guilin:619:
+    type: EM
+    departs: upstream
+    basis: archetype
+    rationale: "动物: the book prints tɤŋ²⁵ u²² (p. 44). The Form has tɤn; the Segments restore t ɤ ŋ. The editors corrected the Form in three Guilin forms (ANIMAL, SEW, WIND). In the other eight Guilin forms with the book's ɤŋ, both layers keep ɤn (see archetype-liusinitic)."
+  liu2007:liusinitic-form-to-segments:guilin:960:
+    type: EM
+    departs: upstream
+    basis: archetype
+    rationale: "风: the book prints fɤŋ⁴² (p. 48). The Form has fɤn; the Segments restore f ɤ ŋ. See ANIMAL."
+  liu2007:liusinitic-form-to-segments:guilin:1457:
+    type: EM
+    departs: upstream
+    basis: archetype
+    rationale: "缝: the book prints fɤŋ²² (p. 48). The Form has fɤn; the Segments restore f ɤ ŋ. See ANIMAL."
+  liu2007:liusinitic-form-to-segments:guilin:1215:
+    type: NT
+    departs: both
+    basis: archetype
+    rationale: "你: the book prints li²³ (p. 75). Both layers of A have an o that the book does not print (Form lio²³, Segments l io): an error of the Form, kept in the Segments (see archetype-liusinitic). Between the layers, the Segments keep io as one segment, where the glide rule gives l j o: a notation difference."
+  liu2007:liusinitic-form-to-segments:guilin:1313:
+    type: IN
+    departs: downstream
+    basis: archetype
+    rationale: "月亮: the book prints lye⁵⁵ liɑŋ²¹ (p. 121), as the Form has. The Segments drop the l (ɥ e). The change is the editors'; whether they meant to correct the Form is not known."
+  liu2007:liusinitic-form-to-segments:jixi:1214:
+    type: IN
+    departs: downstream
+    basis: archetype
+    rationale: "尔: the book prints n̩²¹³ (p. 125), as the Form has. The Segments split the syllabic nasal into n n̩, as in HERE, FLOWER, and Meixian FISH and NOT. The split is the editors'."
+  liu2007:liusinitic-form-to-segments:jixi:1221:
+    type: EM
+    departs: upstream
+    basis: archetype
+    rationale: "孔: the book prints kʰuɑ̃²¹³ (p. 33). The Form has kʰɑ̃, without u; the Segments restore kʰ u ɑ̃, and B has khuo*. The omission is the Form's (see archetype-liusinitic); the editors corrected it."
+  liu2007:liusinitic-form-to-segments:suzhou:1409:
+    type: EM
+    departs: downstream
+    basis: archetype
+    rationale: "看: the book prints køʰ⁵²⁻⁴⁴ (p. 66), with the aspiration mark after the vowel, probably a misprint (the author's note). The Form copies it; the Segments move the mark to the consonant (kʰ ø). The editors corrected the book. ASJP v19 has khe, the same correction."
+  liu2007:liusinitic-form-to-segments:wenzhou:1233:
+    type: EM
+    departs: both
+    basis: archetype
+    rationale: "黄昏: the book prints ɦa³⁴¹⁻³³ ɕy⁴⁴⁻²² (p. 104). The Form drops the vowel (ɦ³⁴¹⁻³³): an error (see archetype-liusinitic). raw/words.tsv and raw/words-new.tsv still have the syllabic ɦ; raw/liusinitic.tsv, from which the Segments come, has ɦ w ɔ. The editors replaced the reading, but not with the book's ɦa."
+
+  # ======================================================================
+  # archetype-liusinitic: from the book to A's Form. New in the second
+  # pass, so these rows keep the status first-pass. In every row the Form
+  # departs from the book (departs: downstream).
+  # ======================================================================
+
+  # Guilin: the Form writes the book's ɤŋ as ɤn in all 11 forms that have
+  # it (4 checked in the first round, 7 in the second).
+  liu2007:archetype-liusinitic:guilin:619:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "动物: the book prints tɤŋ²⁵ (p. 44); the Form has tɤn. The Form writes the book's ɤŋ as ɤn in all 11 Guilin forms that have it, so the change is a habit of the digitisation. The Segments restore ŋ here (type EM on liusinitic-form-to-segments)."
+  liu2007:archetype-liusinitic:guilin:960:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "风: the book prints fɤŋ⁴² (p. 48); the Form has fɤn. See ANIMAL. The Segments restore ŋ."
+  liu2007:archetype-liusinitic:guilin:1457:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "缝: the book prints fɤŋ²² (p. 48); the Form has fɤn. See ANIMAL. The Segments restore ŋ."
+  liu2007:archetype-liusinitic:guilin:1221:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "孔: the book prints kʰɤŋ²³⁻³³ (p. 33); the Form has kʰɤn. See ANIMAL. B has khoN, with the velar nasal of the book."
+  liu2007:archetype-liusinitic:guilin:2:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "尘 in 灰尘: the book prints tsɤŋ²² (p. 38); the Form has tsɤn. See ANIMAL. Checked for the final only (second round)."
+  liu2007:archetype-liusinitic:guilin:156:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "红: the book prints xɤŋ²² (p. 57); the Form has xɤn. See ANIMAL. Checked for the final only (second round)."
+  liu2007:archetype-liusinitic:guilin:670:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "根: the book prints kɤŋ⁴² (p. 51); the Form has kɤn. See ANIMAL. Checked for the final only (second round)."
+  liu2007:archetype-liusinitic:guilin:1200:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "公 in 老公: the book prints kɤŋ⁴²⁻²² (p. 124); the Form has kɤn. See ANIMAL. Checked for the final only (second round)."
+  liu2007:archetype-liusinitic:guilin:1236:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "什 in 什么: the book prints sɤŋ²² (p. 89); the Form has sɤn. See ANIMAL. Checked for the final only (second round)."
+  liu2007:archetype-liusinitic:guilin:1577:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "跟: the book prints kɤŋ⁴² (p. 55); the Form has kɤn. See ANIMAL. Checked for the final only (second round)."
+  liu2007:archetype-liusinitic:guilin:1732:
+    status: first-pass
+    type: CV
+    greg: substantive
+    departs: downstream
+    basis: archetype
+    rationale: "空 in 天空: the book prints kʰɤŋ⁴²⁻²² (p. 99); the Form has kʰɤn. See ANIMAL. Checked for the final only (second round)."
+
+  # Single slips of the digitisation.
+  liu2007:archetype-liusinitic:guilin:227:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "鱼: the book prints ŋ̍²³ tsɿ⁰ (p. 118); the Form has ŋ̍t²³ sɿ⁰, moving the t of 子 into the first syllable. The Segments keep the slip. B has n ci te, as the book."
+  liu2007:archetype-liusinitic:guilin:1215:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "你: the book prints li²³ (p. 75); the Form has lio²³. The Segments keep the o (l io). B has li, as the book."
+  liu2007:archetype-liusinitic:guilin:1224:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "肝: the book prints kuã⁴² (p. 50); the Form has kuɑ⁴², without the tilde. B has kua*, as the book. One of five nasal vowels that lost the tilde (also Jixi SEE, SUN and STAR, and Suzhou COLD)."
+  liu2007:archetype-liusinitic:jixi:1221:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "孔: the book prints kʰuɑ̃²¹³ (p. 33); the Form has kʰɑ̃, without u. The Segments restore u (type EM on liusinitic-form-to-segments). B has khuo*, as the book."
+  liu2007:archetype-liusinitic:jixi:1343:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "阳 in 太阳: the book prints iõ⁴⁴ (p. 98); the Form has iɔ⁴⁴, without the tilde. B has io*, as the book."
+  liu2007:archetype-liusinitic:jixi:1409:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype, asjp-v19
+    rationale: "见 in 看见: the book prints tɕiẽ³⁵ (p. 66); the Form has tɕie³⁵, without the tilde. ASJP v19 has Cie*, as the book; v21.1 drops 见."
+  liu2007:archetype-liusinitic:jixi:1430:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "星星: the book prints ɕiɑ̃⁵⁵ twice (p. 111); the Form's second syllable lacks the tilde (ɕiɑ⁵⁵). B has Sia* Sia*, as the book. The pre-code 'affix' comes from comparing the two syllables as words; the difference is one mark."
+  liu2007:archetype-liusinitic:loudi:1392:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "子 in 虱婆子: the book prints tsɿ⁰ (p. 88); the Form has sɿ⁰. B has ci, as the book."
+  liu2007:archetype-liusinitic:loudi:1408:
+    status: first-pass
+    type: TY
+    cause: unknown
+    departs: downstream
+    basis: archetype
+    rationale: "见 in 听见: the book prints tɕĩ³⁵⁻⁵ (p. 100); the Form has tɕiæ³⁵⁻⁵. The same change in SEE suggests that the editors took the reading of 见 from elsewhere. B has Ci*, as the book."
+  liu2007:archetype-liusinitic:loudi:1409:
+    status: first-pass
+    type: TY
+    cause: unknown
+    departs: downstream
+    basis: archetype
+    rationale: "见 in 看见: the book prints tɕĩ³⁵⁻⁵ (p. 66); the Form has tɕiæ³⁵⁻⁵, as in HEAR. B has Ci*, as the book."
+  liu2007:archetype-liusinitic:meixian:1224:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "肝: the book prints kon³³ (p. 50); the Form has lon³³. B has kon, as the book."
+  liu2007:archetype-liusinitic:nanchang:1277:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "手: the book prints ɕɨu²¹³ (p. 90); the Form has ɕiu²¹³. B has S3u, which writes ɨ as 3."
+  liu2007:archetype-liusinitic:nanchang:1380:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "牙 in 牙齿: the book prints ŋa⁴⁵ (p. 113); the Form has ŋo⁴⁵. B has Na, as the book."
+  liu2007:archetype-liusinitic:suzhou:1287:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "冷: the book prints lã²³¹ (p. 69); the Form has la²³¹, without the tilde. B has la*, as the book."
+  liu2007:archetype-liusinitic:suzhou:1422:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "活 in 活葛: the book prints ɦuəʔ²³_ (p. 61); the Form has ɦuə²³*, without ʔ (checked by the author). The underline is kept as *. B's Suzhou list does not have LIVE."
+  liu2007:archetype-liusinitic:wenzhou:1233:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "黄 in 黄昏: the book prints ɦa³⁴¹⁻³³ (p. 104); the Form has ɦ³⁴¹⁻³³, without the vowel. The Segments replace the syllable with ɦ w ɔ (type EM on liusinitic-form-to-segments). B has ha, as the book."
+  liu2007:archetype-liusinitic:wenzhou:1446:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "来 in 走来: the book prints le⁰ (p. 68); the Form has lo⁰. B has le, as the book."
+
+  # Added on 28 November 2026: loci the author checked in the book during
+  # the review (third round of the archetype sample). The author recorded
+  # these six as reviewed, since they restate departures already judged on
+  # liusinitic-asjp.
+  liu2007:archetype-liusinitic:beijing:962:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "人 in 女人: the book prints ʐən³⁵ (p. 76); the Form has ʐɛn³⁵. B has Z3n, as the book. The reading first entered in the archetype sample was ʐɛn; the author corrected it during the review."
+  liu2007:archetype-liusinitic:beijing:78:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "那: the book prints nᴀ⁵¹ (p. 73); the Form has nɑ⁵¹. The Form writes ᴀ in 17 other Beijing open syllables. B has na, as the book."
+  liu2007:archetype-liusinitic:nanchang:1205:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "舌 in 舌头: the book prints sɛt²¹_ (p. 87); the Form has sət²¹*. B has sEt, as the book."
+  liu2007:archetype-liusinitic:nanchang:1392:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "虱: the book prints sɛt⁵ (p. 88); the Form has sət⁵. B has sEt, as the book."
+  liu2007:archetype-liusinitic:suzhou:1247:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "耳 in 耳朵: the book prints ȵi²³¹⁻²² (p. 46); the Form has ȵ²³¹⁻²², without the vowel. B has 5i, as the book."
+  liu2007:archetype-liusinitic:wenzhou:2108:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "雨: the book prints vu²⁴ (p. 119); the Form has v²⁴, without the vowel. B has vu, as the book."
+
+  # Added on 28 November 2026, after the author checked the last three
+  # Beijing forms: the book prints ᴀ where the Form has ɑ. Recorded as the
+  # author's decision.
+  liu2007:archetype-liusinitic:beijing:1202:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "大: the book prints tᴀ⁵¹ (p. 42); the Form has tɑ⁵¹. ᴀ is the Sinological letter for the open central vowel; ɑ is the open back vowel. The Form writes ᴀ in 17 other Beijing open syllables. B has ta, as the book."
+  liu2007:archetype-liusinitic:beijing:1423:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "打架: the book prints tᴀ²¹⁴⁻²¹ tɕiᴀ⁵¹ (p. 41); the Form has tɑ²¹⁴⁻²¹ tɕiɑ⁵¹. The Form writes 打 as tᴀ in HIT and HUNT, as the book does. B's Beijing list does not have FIGHT."
+  liu2007:archetype-liusinitic:beijing:1449:
+    status: first-pass
+    type: TY
+    departs: downstream
+    basis: archetype
+    rationale: "擦: the book prints tsʰᴀ⁵⁵ (p. 35); the Form has tsʰɑ⁵⁵. B's Beijing list does not have RUB."

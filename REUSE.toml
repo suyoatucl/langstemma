@@ -1,0 +1,29 @@
+# Licence declarations by path, following the REUSE specification
+# (https://reuse.software/spec-3.3/).
+version = 1
+
+[[annotations]]
+path = ["src/**", "tests/**", "pyproject.toml", "REUSE.toml", ".gitignore", ".gitattributes", "pilot/*.py"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Siyang Quan"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Readings quoted from works in copyright (cases/*/archetype/) are short
+# quotations for research, with page references; they are not covered by
+# CC BY 4.0 (see README, "Data, licences and ethics").
+[[annotations]]
+path = ["README.md", "CITATION.cff", ".zenodo.json", "docs/**", "witnesses/**", "cases/**", "census/**", "pilot/README.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Siyang Quan"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# The pilot tables contain readings from two CC BY 4.0 datasets.
+[[annotations]]
+path = ["pilot/*.csv"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+  "2025 Søren Wichmann, Eric W. Holman, Cecil H. Brown, Matthew S. Dryer and Qibin Ran (eds.), The ASJP Database v21",
+  "Liu Lili, Wang Hongzhong and Bai Ying (2007), via Lexibank liusinitic",
+  "2026 Siyang Quan",
+]
+SPDX-License-Identifier = "CC-BY-4.0"

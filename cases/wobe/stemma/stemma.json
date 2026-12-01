@@ -1,0 +1,177 @@
+{
+ "title": "Stemma of the Wobé list (Hofer and Link 1980)",
+ "nodes": [
+  {
+   "id": "book",
+   "kind": "edition",
+   "label": "Hofer and Link (1980)",
+   "detail": "printed data sheet; not consulted",
+   "edition": "hoferlink1980-ed1"
+  },
+  {
+   "id": "asjp-v19:lists",
+   "kind": "layer",
+   "group": "asjp",
+   "label": "lists.txt, v19 (2020)",
+   "detail": "40-item list in ASJP code, made by VV"
+  },
+  {
+   "id": "asjp-web",
+   "kind": "hypothetical",
+   "group": "asjp",
+   "label": "website, version not stated",
+   "detail": "the page of WOBE; date of download not stated"
+  },
+  {
+   "id": "asjp-lists:lists",
+   "kind": "layer",
+   "group": "asjp",
+   "label": "lists.txt, v21.1 (2026)",
+   "detail": "the same 40 items; released 2026-09-25"
+  },
+  {
+   "id": "hf:data",
+   "kind": "layer",
+   "group": "hf",
+   "label": "data.jsonl (2026)",
+   "detail": "30 rows; synonyms share a cell"
+  }
+ ],
+ "groups": [
+  {
+   "id": "asjp",
+   "siglum": "ASJP",
+   "label": "ASJP Database (lexibank/asjp) | pinned CLDF releases v19 and v21.1",
+   "colour": 2
+  },
+  {
+   "id": "hf",
+   "siglum": "HF",
+   "label": "Hugging Face: TheReinventGuy/wobe-asjp-wordlist | revision ba9435b",
+   "colour": 3
+  }
+ ],
+ "edges": [
+  {
+   "from": "book",
+   "to": "asjp-v19:lists",
+   "agent": "Viveka Velupillai (VV)",
+   "transformation": "transcription | into ASJP code",
+   "evidence": "declared",
+   "declared": "raw/sources.csv and cldf/sources.bib (entry 11334) cite the data sheet; raw/sources.csv and cldf/languages.csv name the transcriber",
+   "note": "Not measured: the printed data sheet was not consulted (its access is restricted), so protocol step P8 is skipped.",
+   "measures": {}
+  },
+  {
+   "from": "asjp-v19:lists",
+   "to": "asjp-lists:lists",
+   "collation": "asjp-v19-to-v21",
+   "agent": "ASJP editors",
+   "transformation": "no change to this list",
+   "evidence": "both",
+   "declared": "the same list and source in both versions",
+   "measures": {
+    "scribe": "identity",
+    "loci": 30,
+    "explained": 30,
+    "identical": 30,
+    "designed": {},
+    "variants": {},
+    "irreversible": {},
+    "lost_contrasts": {
+     "tone": 0,
+     "merger": 0,
+     "other": 0
+    },
+    "recoverability": 1.0
+   }
+  },
+  {
+   "from": "asjp-v19:lists",
+   "to": "asjp-web",
+   "transformation": "the same list | in later versions",
+   "evidence": "inferred",
+   "uncertain": true,
+   "note": "The website shows the current database (version 21 in 2026). The list is the same in v19 and v21.1, so it is taken to be the same on the website.",
+   "measures": {}
+  },
+  {
+   "from": "asjp-web",
+   "to": "hf:data",
+   "collation": "asjp-hf",
+   "measured_through": "asjp-lists:lists",
+   "agent": "the uploader of the dataset",
+   "transformation": "copy into JSON Lines; | the 10 items without data left out",
+   "evidence": "both",
+   "declared": "the dataset card names the ASJP web page of the list as its source, without a version or a date",
+   "note": "Measured on the v21.1 list file, which stands in for the web page: v19 and v21.1 have the same list. v21.1 itself cannot be the source, since it was released after the dataset's last change.",
+   "measures": {
+    "scribe": "identity",
+    "loci": 30,
+    "explained": 30,
+    "identical": 30,
+    "designed": {},
+    "variants": {},
+    "irreversible": {},
+    "lost_contrasts": {
+     "tone": 0,
+     "merger": 0,
+     "other": 0
+    },
+    "recoverability": 1.0
+   }
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "hf-from-asjp-list",
+   "claim": "The Hugging Face rows copy ASJP's list of Wobé, as the web page or a list file gives it.",
+   "status": "supported",
+   "evidence": [
+    {
+     "kind": "declared",
+     "text": "The dataset card names https://asjp.clld.org/languages/WOBE as its source, and Hofer and Link (1980) as the source publication."
+    },
+    {
+     "kind": "variants",
+     "text": "All 30 rows agree with the 30 items of the list that have data: the same forms and the same English glosses (collation asjp-hf, 30 of 30 explained by identity)."
+    },
+    {
+     "kind": "format",
+     "text": "Synonyms share one cell, separated by a comma (you: mo, amo*; night: ma*o*, kw~iye), as in the list file and on the web page. The CLDF release of ASJP gives each synonym its own row (WOBE-2-1 mo, WOBE-2-2 amo*)."
+    }
+   ]
+  },
+  {
+   "id": "hf-from-cldf",
+   "claim": "The rows were made from the CLDF release of ASJP (cldf/forms.csv).",
+   "status": "not supported",
+   "evidence": [
+    {
+     "kind": "format",
+     "text": "The CLDF release splits synonyms into rows and keeps the ten items without data out of forms.csv; the copy keeps the synonyms in one cell, as the list file does. Rejoining the CLDF rows would give the same cells, so the format makes this hypothesis less likely without ruling it out."
+    },
+    {
+     "kind": "chronology",
+     "text": "Of the CLDF releases, v21.1 cannot be the source: it was released on 2026-09-25, after the dataset's last change on 2026-09-24. v19 (2020) and v21 (2025) remain possible."
+    }
+   ]
+  },
+  {
+   "id": "version-from-content",
+   "claim": "The content of the copy shows which version of ASJP it was made from.",
+   "status": "rejected",
+   "evidence": [
+    {
+     "kind": "variants",
+     "text": "The list is the same in v19 (2020) and v21.1 (2025): 30 of 30 items with data agree (collation asjp-v19-to-v21). The two versions differ only in the classification and the population figure, which the copy does not keep."
+    },
+    {
+     "kind": "chronology",
+     "text": "The dataset was created on 2026-09-18 and last changed on 2026-09-24 (Hugging Face API). The card gives neither the version of ASJP nor the date of download. The release dates exclude only v21.1, which appeared on 2026-09-25."
+    }
+   ]
+  }
+ ],
+ "skipped_collations": []
+}

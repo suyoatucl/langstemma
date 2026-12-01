@@ -1,0 +1,56 @@
+# Case: the ASJP list of Wobé and its copy on Hugging Face.
+#
+# A downstream check with one edge: from the ASJP list WOBE (transcribed by
+# Viveka Velupillai from Hofer and Link 1980) to the Hugging Face dataset
+# TheReinventGuy/wobe-asjp-wordlist, which presents the list as a seed
+# lexicon for machine translation. The printed source is not consulted:
+# its access is restricted, so protocol step P8 is skipped.
+
+schema: langstemma-case/0.1
+id: wobe
+title: "Wobé: the ASJP list WOBE and its copy on Hugging Face"
+work: hoferlink1980
+
+sources:
+  # The CLDF release is read only for its ParameterTable, which maps ASJP
+  # item numbers to Concepticon ids.
+  asjp: {adapter: cldf, path: cldf/cldf-metadata.json}
+  asjp-lists: {witness: asjp, adapter: asjp-lists, path: raw/lists.txt, concept_map: asjp}
+  # The same list in ASJP v19 (tag dated 2020-05-23).
+  asjp-v19: {witness: asjp-v19, adapter: asjp-lists, path: raw/lists.txt, concept_map: asjp}
+  # One row per ASJP item; concept_id holds the ASJP item number. As in
+  # ASJP's list file, synonyms share one cell, separated by commas.
+  hf: {witness: hf-wobe-asjp, adapter: tabular, path: data.jsonl, concept_map: asjp,
+       mapping: {format: jsonl, doculect: {value: wob}, concept: {column: concept_id},
+                 gloss: {column: english}, layers: {data: asjp}, split_synonyms: true}}
+
+doculects:
+  - {id: wobe, name: Wobé, asjp: WOBE, asjp-v19: WOBE, hf: wob}
+
+# Options of `langstemma metrics` and `langstemma stemma` (README, sections 1.6 and 1.7).
+metrics:
+  visibility: paratext/visibility.yaml
+
+stemma:
+  spec: stemma/stemma.yaml
+
+# Options of `langstemma report`: the figure of variant types by edge.
+report:
+  figure:
+    heading: "Wobé (Hofer and Link 1980)"
+    edges:
+      - {collation: asjp-hf, label: "ASJP list → Hugging Face rows"}
+
+collations:
+  - id: asjp-hf
+    upstream: {source: asjp-lists, layer: lists}
+    downstream: {source: hf, layer: data}
+    scribe: {identity: true}
+    note: "From ASJP's list file to the Hugging Face rows. The dataset card names the ASJP web page of the list as its source."
+
+  - id: asjp-v19-to-v21
+    upstream: {source: asjp-v19, layer: lists}
+    downstream: {source: asjp-lists, layer: lists}
+    scribe: {identity: true}
+    apparatus: false
+    note: "The list in ASJP v19 (CLDF release of 2020) against ASJP v21.1 (CLDF release of 2026, database version 21 of 2025), to see whether the content can date the copy."

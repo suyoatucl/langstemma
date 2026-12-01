@@ -1,0 +1,35 @@
+digraph stemma {
+  graph [rankdir=TB, bgcolor="#fcfcfb", fontname="DejaVu Sans", fontsize=12, fontcolor="#0b0b0b", nodesep=0.45, ranksep=0.55, pad=0.25, labelloc=t, label=<<b>Stemma of the Wobé list (Hofer and Link 1980)</b>>];
+  node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#52514e", penwidth=1.4, fontname="DejaVu Sans", fontsize=11, fontcolor="#0b0b0b", margin="0.12,0.06"];
+  edge [color="#52514e", fontname="DejaVu Sans", fontsize=9, fontcolor="#52514e", arrowsize=0.7, penwidth=1.3];
+    "book" [label=<<b>Hofer and Link (1980)</b><br/><font point-size="9" color="#52514e">printed data sheet; not consulted</font>>, tooltip="printed data sheet; not consulted", peripheries=2, style="filled"];
+  subgraph "cluster_asjp" {
+    label=<ASJP Database (lexibank/asjp)<br align="left"/>pinned CLDF releases v19 and v21.1<br align="left"/>>; fontsize=10; fontcolor="#0b0b0b"; style="rounded"; color="#eb6834"; penwidth=1.6; labeljust=l; labelloc=b; margin=14;
+    "asjp-v19:lists" [label=<<b>lists.txt, v19 (2020)</b><br/><font point-size="9" color="#52514e">40-item list in ASJP code, made by VV</font>>, tooltip="40-item list in ASJP code, made by VV", color="#eb6834"];
+    "asjp-web" [label=<<b>website, version not stated</b><br/><font point-size="9" color="#52514e">the page of WOBE; date of download not stated</font>>, tooltip="the page of WOBE; date of download not stated", color="#9a9893", fontcolor="#9a9893", style="rounded,dashed"];
+    "asjp-lists:lists" [label=<<b>lists.txt, v21.1 (2026)</b><br/><font point-size="9" color="#52514e">the same 40 items; released 2026-09-25</font>>, tooltip="the same 40 items; released 2026-09-25", color="#eb6834"];
+  }
+  subgraph "cluster_hf" {
+    label=<Hugging Face: TheReinventGuy/wobe-asjp-wordlist<br align="left"/>revision ba9435b<br align="left"/>>; fontsize=10; fontcolor="#0b0b0b"; style="rounded"; color="#1baf7a"; penwidth=1.6; labeljust=l; labelloc=b; margin=14;
+    "hf:data" [label=<<b>data.jsonl (2026)</b><br/><font point-size="9" color="#52514e">30 rows; synonyms share a cell</font>>, tooltip="30 rows; synonyms share a cell", color="#1baf7a"];
+  }
+  "book" -> "asjp-v19:lists" [style=dashed, label=<transcription<br/>into ASJP code>, tooltip="Viveka Velupillai (VV); raw/sources.csv and cldf/sources.bib (entry 11334) cite the data sheet; raw/sources.csv and cldf/languages.csv name the transcriber; Not measured: the printed data sheet was not consulted (its access is restricted), so protocol step P8 is skipped."];
+  "asjp-v19:lists" -> "asjp-lists:lists" [style=solid, label=<no change to this list<br/>explained 30 of 30>, tooltip="ASJP editors; the same list and source in both versions"];
+  "asjp-v19:lists" -> "asjp-web" [style=dotted, label=<the same list<br/>in later versions>, tooltip="The website shows the current database (version 21 in 2026). The list is the same in v19 and v21.1, so it is taken to be the same on the website.", color="#9a9893"];
+  "asjp-web" -> "hf:data" [style=solid, label=<copy into JSON Lines;<br/>the 10 items without data left out<br/>explained 30 of 30>, tooltip="the uploader of the dataset; the dataset card names the ASJP web page of the list as its source, without a version or a date; Measured on the v21.1 list file, which stands in for the web page: v19 and v21.1 have the same list. v21.1 itself cannot be the source, since it was released after the dataset's last change."];
+  subgraph cluster_key {
+    label=<Key>; fontsize=9; fontcolor="#52514e"; style="rounded"; color="#dcdbd5"; margin=10;
+    node [shape=point, width=0.04, color="#52514e"];
+    {rank=same; k0a; k0b;}
+    k0a -> k0b [style=solid, penwidth=1.3, label=<declared and inferred>, minlen=3];
+    {rank=same; k1a; k1b;}
+    k1a -> k1b [style=dashed, penwidth=1.3, label=<declared only>, minlen=3];
+    k0a -> k1a [style=invis];
+    {rank=same; k2a; k2b;}
+    k2a -> k2b [style=dotted, penwidth=1.3, label=<inferred only>, minlen=3];
+    k1a -> k2a [style=invis];
+    {rank=same; k3a; k3b;}
+    k3a -> k3b [style=solid, penwidth=2.6, label=<information lost>, minlen=3];
+    k2a -> k3a [style=invis];
+  }
+}

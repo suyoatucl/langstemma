@@ -1,0 +1,106 @@
+# Scribe model for the step from the Form column to the Segments column
+# inside lexibank/liusinitic (v1.4). Rules run in order on the NFD form.
+#
+# How the layers were made (from the files of the witness):
+# - Value and Form are the same in every row (4,302 rows).
+# - The Segments of the CLDF come from raw/liusinitic.tsv, column TOKENS:
+#   for a token written "a/b" the CLDF keeps a, and "Ø" is left out.
+# - raw/words.tsv shows the editors' segmentation by hand, with
+#   "source/target" notes such as ə˞/ə (erhua removed) and ²¹/²¹³
+#   (citation tone kept); raw/prepare.py then wrote medial vowels as
+#   glides and normalised symbols to BIPA.
+# - The mark * after a tone value stands for the book's underline under
+#   the tone value, which shows a short tone (checked against the printed
+#   book by the author, 2026-11-04; raw/words.tsv SAMPA writes it _).
+# The rules below state the regular changes. A difference that they do
+# not explain is a variant between the two layers (pre-code "layer").
+
+kind: text
+id: liusinitic-form-to-segments
+version: "0.1.1"
+title: "liusinitic: Form to Segments"
+basis: >-
+  Reconstructed by comparing the Form and Segments columns of
+  lexibank/liusinitic v1.4 for the nine doculects of the case, with
+  raw/words.tsv, raw/liusinitic.tsv and raw/prepare.py as evidence.
+normalise: NFD
+classes:
+  # V: vowels. W: vowels and the combining marks that follow a vowel in
+  # NFD (nasal tilde, syllabic marks, lowering, retraction); W is used to
+  # ask whether a vowel comes before.
+  V: "aeiouyɑɛɔəɤɯøœɐɵʉɨʏɪʊæɒɿʅʯᴀᴇ"
+  W: "aeiouyɑɛɔəɤɯøœɐɵʉɨʏɪʊæɒɿʅʯᴀᴇ\u0303\u0329\u030d\u031e\u0320"
+  T: "⁰¹²³⁴⁵"
+
+rules:
+  - id: sandhi
+    regex: "⁻{T}+\\*?"
+    out: ""
+    type: TS
+    note: "The value in context after a citation tone (³⁴¹⁻³³), with its own mark * if it has one, is dropped; Segments keep the citation tone (raw/words.tsv writes ³³/³⁴¹)."
+
+  - id: tone-mark
+    regex: "(?<={T})\\*"
+    out: ""
+    type: NT
+    note: "The mark * after a tone value is dropped. It stands for the book's underline under two-digit tone values, which the front matter explains as a short tone (五度调值下的短横表示时长短). The Segments keep the digits; shortness stays recoverable from the ʔ or stop coda of the syllable. (Type changed from TD to NT in 0.1.1.)"
+
+  - id: erhua
+    regex: "(?<={W})r(?={T}|\\s|$)"
+    out: ""
+    type: SM
+    note: "The r of erhua after a vowel is dropped (raw/words.tsv writes ə˞/ə, ɑ˞/ɑ), so rhotacised and plain finals merge."
+
+  - id: glide-ji
+    regex: "j[iɪ](?={V})"
+    out: "j"
+    type: NT
+    note: "An initial glide written ji before a vowel (Wenzhou jieu) is written j."
+
+  - id: glide-jy
+    regex: "jy(?={V})"
+    out: "ɥ"
+    type: NT
+    note: "An initial glide written jy before a vowel (Wenzhou jyoŋ) is written ɥ."
+
+  - id: medial-i
+    regex: "(?<!{W})i(?={V})"
+    out: "j"
+    type: NT
+    note: "i before a vowel, and not after one, is the glide j."
+
+  - id: medial-u
+    regex: "(?<!{W})u(?={V})"
+    out: "w"
+    type: NT
+    note: "u before a vowel, and not after one, is the glide w."
+
+  - id: medial-y
+    regex: "(?<!{W})y(?={V})"
+    out: "ɥ"
+    type: NT
+    note: "y before a vowel, and not after one, is the glide ɥ."
+
+  - id: bipa-tʂ
+    regex: "tʂ"
+    out: "ʈʂ"
+    type: NT
+    note: "BIPA writes the retroflex affricate with ʈ."
+
+  - id: bipa-ᴀ
+    regex: "ᴀ"
+    out: "a̠"
+    type: NT
+    note: "ᴀ (a central open vowel in Chinese dialectology) is written a̠. CLTS itself reads ᴀ as ɑ̟."
+
+  - id: bipa-ᴇ
+    regex: "ᴇ"
+    out: "e̞"
+    type: NT
+    note: "ᴇ is written e̞. CLTS does not know ᴇ."
+
+  - id: bipa-ȵ
+    regex: "ȵ"
+    out: "ɲ"
+    type: NT
+    note: "ȵ is written ɲ. CLTS itself keeps ȵ."

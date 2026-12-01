@@ -1,0 +1,11 @@
+# Sound classes from CLTS (system 'dolgo').
+kind: soundclass
+id: soundclass-dolgo
+version: "0.1.0"
+title: "Dolgopolsky sound classes (Dolgopolsky 1964)"
+system: dolgo
+drop: [tone]
+basis: >-
+  CLTS sound-class system 'dolgo' (the version pinned in the lock file).
+  Each segment is written as its class; tones are dropped. Strings without
+  spaces are split into the longest sounds that BIPA knows.

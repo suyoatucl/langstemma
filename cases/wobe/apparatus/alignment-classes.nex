@@ -1,0 +1,13 @@
+#NEXUS
+
+[Reading classes of the alignment table; one character per locus.]
+
+BEGIN DATA;
+  DIMENSIONS NTAX=3 NCHAR=30;
+  FORMAT DATATYPE=STANDARD MISSING=? GAP=- SYMBOLS="ABCDEFGHIJ";
+  MATRIX
+    'asjp-v19:lists'   AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+    'asjp-lists:lists' AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+    'hf:data'          AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+  ;
+END;

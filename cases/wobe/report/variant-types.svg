@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="453.6pt" height="102.24pt" viewBox="0 0 453.6 102.24" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 102.24 
+L 453.6 102.24 
+L 453.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 211.5 27.36 
+L 211.5 56.16 
+" clip-path="url(#pe353f151d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 275.4 27.36 
+L 275.4 56.16 
+" clip-path="url(#pe353f151d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 339.3 27.36 
+L 339.3 56.16 
+" clip-path="url(#pe353f151d4)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 149.8 34.56 
+L 400 34.56 
+Q 402.2 34.56 402.2 36.76 
+L 402.2 46.76 
+Q 402.2 48.96 400 48.96 
+L 149.8 48.96 
+Q 147.6 48.96 147.6 46.76 
+L 147.6 36.76 
+Q 147.6 34.56 149.8 34.56 
+z
+" clip-path="url(#pe353f151d4)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="147.6" y="66.518359" transform="rotate(-0 147.6 66.518359)">0%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="211.5" y="66.518359" transform="rotate(-0 211.5 66.518359)">25%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="275.4" y="66.518359" transform="rotate(-0 275.4 66.518359)">50%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="339.3" y="66.518359" transform="rotate(-0 339.3 66.518359)">75%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="403.2" y="66.518359" transform="rotate(-0 403.2 66.518359)">100%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="141.21" y="43.838437" transform="rotate(-0 141.21 43.838437)">ASJP list → Hugging Face rows</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="408.312" y="43.708242" transform="rotate(-0 408.312 43.708242)">n = 30</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="150.6" y="43.578359" transform="rotate(-0 150.6 43.578359)">100%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 7.2 88.2 
+L 14.4 88.2 
+Q 15.84 88.2 15.84 86.76 
+L 15.84 81.72 
+Q 15.84 80.28 14.4 80.28 
+L 7.2 80.28 
+Q 5.76 80.28 5.76 81.72 
+L 5.76 86.76 
+Q 5.76 88.2 7.2 88.2 
+z
+" clip-path="url(#p2384ead2fd)" style="fill: #d9d9d9"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="20.16" y="86.188535" transform="rotate(-0 20.16 86.188535)">No difference</text>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="5.76" y="19.078242" transform="rotate(-0 5.76 19.078242)">Variant types by edge: Wobé: the ASJP list WOBE and its copy on Hugging Face</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe353f151d4">
+   <rect x="147.6" y="27.36" width="255.6" height="28.8"/>
+  </clipPath>
+  <clipPath id="p2384ead2fd">
+   <rect x="0" y="0" width="453.6" height="102.24"/>
+  </clipPath>
+ </defs>
+</svg>

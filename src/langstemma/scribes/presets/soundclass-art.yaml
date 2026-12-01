@@ -1,0 +1,11 @@
+# Sound classes from CLTS (system 'art').
+kind: soundclass
+id: soundclass-art
+version: "0.1.0"
+title: "Articulation classes (sonority) of LingPy"
+system: art
+drop: [tone]
+basis: >-
+  CLTS sound-class system 'art' (the version pinned in the lock file).
+  Each segment is written as its class; tones are dropped. Strings without
+  spaces are split into the longest sounds that BIPA knows.

@@ -1,0 +1,69 @@
+# Visibility audit of the witnesses of the liu2007 case (README, section 1.7).
+# Descriptive only; no ranking. For each criterion: yes, partial or no,
+# with a note on where the witness says it (or does not).
+#
+# Checked by DeepSeek-V4-Pro (first pass), 2026-11-04; reviewed by the author, 2026-11-29.
+# Sources read: README.md, cldf/README.md, cldf/cldf-metadata.json,
+# FORMS.md, TRANSCRIPTION.md and raw/ of each witness (versions in the lock
+# file), and for ASJP also cldf/sources.bib, cldf/languages.csv and
+# cldf/media/Guidelines.pdf.
+
+checked_by: DeepSeek-V4-Pro (first pass)
+reviewed_by: the author
+reviewed_on: 2026-11-29
+date: 2026-11-04
+
+criteria:
+  transcription: "The transcription system is stated"
+  unencoded: "Information that is not encoded is stated (for example tones, sandhi, the short-tone underline)"
+  upstream: "The upstream witness and its version are stated"
+  authors: "The printed source and all its authors are stated"
+  licence: "The licence is stated in relation to the terms of the upstream source"
+  transformations: "The transformations from the source are described"
+
+witnesses:
+  liusinitic:
+    label: "A: Lexibank liusinitic v1.4"
+    cited_authors: "Líu, L.; Wáng, H.; Bǎi, Y."
+    cited_in: "cldf/cldf-metadata.json (dc:bibliographicCitation); README.md"
+    transcription:
+      value: partial
+      note: "The Segments are declared BIPA (README badges; TRANSCRIPTION.md lists the segments). The notation of the Value column, taken from the book (tone digits, ⁻ for sandhi, * for the underline of short tones), is not explained."
+    unencoded:
+      value: "no"
+      note: "Nothing says that the Segments drop sandhi values, the short-tone mark and the r of erhua. The changes show only in the source/target notes of raw/words.tsv."
+    upstream:
+      value: partial
+      note: "The book is cited (one edition exists). The digitised data are said to be downloaded on 2021-07-24 (raw/README.md), without naming where from."
+    authors:
+      value: "yes"
+      note: "All three authors are cited."
+    licence:
+      value: "no"
+      note: "The dataset is CC BY 4.0. The terms of the book, which is in copyright, are not mentioned."
+    transformations:
+      value: partial
+      note: "FORMS.md describes the value-to-form step in general terms; raw/prepare.py contains the segmentation code. The choices it makes (glides, erhua, sandhi) are not described in prose."
+
+  asjp:
+    label: "B: ASJP v21.1 (the nine lists from Liu et al. 2007)"
+    cited_authors: "刘俐李"
+    cited_in: "cldf/sources.bib (the entries of the nine lists)"
+    transcription:
+      value: partial
+      note: "The Segments are described as BIPA (TRANSCRIPTION.md), but the ASJP code of the Form column is not described in the release. Guidelines.pdf (2007) covers the choice of words only."
+    unencoded:
+      value: "no"
+      note: "Nothing in the release says that ASJP code leaves out tone, length and the like."
+    upstream:
+      value: "yes"
+      note: "Each list cites the book (author, year, title, publisher) in sources.bib, and the transcriber (Qibin Ran) in languages.csv."
+    authors:
+      value: partial
+      note: "One of three authors is cited (刘俐李)."
+    licence:
+      value: "no"
+      note: "The dataset is CC BY 4.0. The terms of the book are not mentioned."
+    transformations:
+      value: partial
+      note: "FORMS.md and etc/orthography.tsv describe the CLDF conversion and the re-expansion into BIPA. The transcription from the book into ASJP code is not described."

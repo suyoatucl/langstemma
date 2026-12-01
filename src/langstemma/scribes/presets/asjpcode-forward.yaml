@@ -1,0 +1,151 @@
+# IPA (BIPA segments) to ASJP code.
+#
+# Basis: the ASJP code of Brown et al. (2008), with 7 vowel and 34
+# consonant symbols, the modifiers * (nasalised vowel), " (glottalised
+# consonant), ~ (two symbols in one position) and $ (three symbols), and
+# aspiration written as a following h. Tone and length are not encoded.
+#
+# The definition leaves some cases open. The choices made here are listed
+# under `choices`; a case can override them with reviewed conventions.
+# Rules are matched on the words of the BIPA sound name; the first rule
+# whose `all` words are present and whose `none` words are absent wins.
+
+id: asjpcode-forward
+version: "0.1.1"
+title: "IPA (BIPA) to ASJP code"
+basis: "Brown, Holman, Wichmann and Velupillai (2008); ASJP Database conventions as practised in v21."
+choices:
+  - "Open front unrounded [a] is written a, as ASJP transcribers do in practice; the published table lists a under E."
+  - "Open back [ɑ ɒ] are written o, as the published table does."
+  - "Retroflex and alveolo-palatal sibilants are merged with post-alveolar ones (S Z C j); the code has no separate symbols for them."
+  - "Apical vowels [ɿ ʅ] are written 3 (close central or back); Sinitic transcribers often write i, which belongs in case conventions."
+  - "Palatal and labio-velar approximants are written y and w; transcribers who write glides as vowels need a case convention."
+drop: [tone]
+boundary: " "
+unknown: "?"
+
+classes:
+  C: "pbfvmw84tdszcnSZCjT5ykgxNqGXh7lLr!"
+  V: "ie3auoE"
+
+modifiers:
+  - {feature: aspirated, append: "h"}
+  - {feature: nasalized, append: "*"}
+  - {feature: ejective, append: "\""}
+  - {feature: glottalized, append: "\""}  # CLTS names tsˀ "glottalized"; ASJP's " marks both (0.1.1)
+  - {feature: labialized, append: "w~"}
+  - {feature: palatalized, append: "y~"}
+  - {feature: rhotacized, append: "r"}
+  - {feature: long}
+  - {feature: syllabic}
+  - {feature: non-syllabic}
+  - {feature: breathy}
+  - {feature: creaky}
+  - {feature: devoiced}
+  - {feature: unreleased}
+  - {feature: velarized}
+  - {feature: pharyngealized}
+  - {feature: retracted}
+  - {feature: advanced}
+  - {feature: centralized}
+  - {feature: mid-centralized}
+  - {feature: raised}
+  - {feature: lowered}
+
+consonants:
+  - {all: [click], out: "!"}
+  # doubly articulated and pre-nasalised stops occupy one position: ~
+  - {all: [velar-and-bilabial, nasal], out: "Nm~"}
+  - {all: [velar-and-bilabial, voiced], out: "gb~"}
+  - {all: [velar-and-bilabial], out: "kp~"}
+  - {all: [pre-nasalized, bilabial, voiceless], out: "mp~"}
+  - {all: [pre-nasalized, bilabial], out: "mb~"}
+  - {all: [pre-nasalized, alveolar, voiceless], out: "nt~"}
+  - {all: [pre-nasalized, alveolar], out: "nd~"}
+  - {all: [pre-nasalized, velar, voiceless], out: "Nk~"}
+  - {all: [pre-nasalized, velar], out: "Ng~"}
+  - {all: [implosive, bilabial], out: "b\""}
+  - {all: [implosive, alveolar], out: "d\""}
+  - {all: [implosive, retroflex], out: "d\""}
+  - {all: [implosive, palatal], out: "T\""}
+  - {all: [implosive, velar], out: "g\""}
+  - {all: [glottal, stop], out: "7"}
+  - {all: [glottal], out: "h"}
+  - {all: [pharyngeal], out: "X"}
+  - {all: [epiglottal], out: "X"}
+  - {all: [uvular, nasal], out: "N"}
+  - {all: [uvular, trill], out: "r"}
+  - {all: [uvular, stop, voiced], out: "G"}
+  - {all: [uvular, stop], out: "q"}
+  - {all: [uvular], out: "X"}
+  - {all: [lateral, alveolar, approximant], out: "l"}
+  - {all: [lateral, dental, approximant], out: "l"}
+  - {all: [lateral], out: "L"}
+  - {all: [trill], out: "r"}
+  - {all: [tap], out: "r"}
+  - {all: [flap], out: "r"}
+  - {all: [alveolar, approximant], out: "r"}
+  - {all: [retroflex, approximant], out: "r"}
+  - {all: [nasal, bilabial], out: "m"}
+  - {all: [nasal, labio-dental], out: "m"}
+  - {all: [nasal, dental], out: "4"}
+  - {all: [nasal, alveolar], out: "n"}
+  - {all: [nasal, retroflex], out: "n"}
+  - {all: [nasal, alveolo-palatal], out: "5"}
+  - {all: [nasal, palatal], out: "5"}
+  - {all: [nasal, velar], out: "N"}
+  - {all: [affricate, alveolar, sibilant], out: "c"}
+  - {all: [affricate, dental, sibilant], out: "c"}
+  - {all: [affricate, sibilant, voiced], out: "j"}
+  - {all: [affricate, sibilant], out: "C"}
+  - {all: [affricate, labio-dental], out: "pf~"}
+  - {all: [fricative, sibilant, alveolar, voiced], out: "z"}
+  - {all: [fricative, sibilant, alveolar], out: "s"}
+  - {all: [fricative, sibilant, dental, voiced], out: "z"}
+  - {all: [fricative, sibilant, dental], out: "s"}
+  - {all: [fricative, sibilant, voiced], out: "Z"}
+  - {all: [fricative, sibilant], out: "S"}
+  - {all: [fricative, bilabial, voiced], out: "b"}
+  - {all: [fricative, bilabial], out: "p"}
+  - {all: [fricative, labio-dental, voiced], out: "v"}
+  - {all: [fricative, labio-dental], out: "f"}
+  - {all: [fricative, dental], out: "8"}
+  - {all: [fricative, velar], out: "x"}
+  - {all: [fricative, palatal, voiced], out: "Z", note: "Non-sibilant palatal fricatives; rare in the cases so far."}
+  - {all: [fricative, palatal], out: "S", note: "Non-sibilant palatal fricatives; rare in the cases so far."}
+  - {all: [stop, bilabial, voiced], out: "b"}
+  - {all: [stop, bilabial], out: "p"}
+  - {all: [stop, dental, voiced], out: "d"}
+  - {all: [stop, dental], out: "t"}
+  - {all: [stop, alveolar, voiced], out: "d"}
+  - {all: [stop, alveolar], out: "t"}
+  - {all: [stop, retroflex, voiced], out: "d"}
+  - {all: [stop, retroflex], out: "t"}
+  - {all: [stop, palatal], out: "T"}
+  - {all: [stop, velar, voiced], out: "g"}
+  - {all: [stop, velar], out: "k"}
+  - {all: [approximant, palatal], out: "y"}
+  - {all: [approximant, labio-palatal], out: "y", note: "No symbol for [ɥ]; y chosen as palatal."}
+  - {all: [approximant, labio-velar], out: "w"}
+  - {all: [approximant, velar], out: "w", note: "No symbol for [ɰ]; w chosen."}
+  - {all: [approximant, labio-dental], out: "v"}
+
+vowels:
+  - {all: [with-friction], out: "3"}
+  - {all: [close, front], out: "i"}
+  - {all: [near-close, near-front], out: "i"}
+  - {all: [near-close, near-back], out: "u"}
+  - {all: [close-mid, front], out: "e"}
+  - {all: [mid, front], out: "e"}
+  - {all: [open-mid, front], out: "E"}
+  - {all: [near-open, front], out: "E"}
+  - {all: [open, front, unrounded], out: "a"}
+  - {all: [open, front], out: "E"}
+  - {all: [near-open, central], out: "a"}
+  - {all: [open, central], out: "a"}
+  - {all: [central], out: "3"}
+  - {all: [close, back], out: "u"}
+  - {all: [close-mid, back], out: "o"}
+  - {all: [mid, back], out: "o"}
+  - {all: [open-mid, back], out: "o"}
+  - {all: [open, back], out: "o"}

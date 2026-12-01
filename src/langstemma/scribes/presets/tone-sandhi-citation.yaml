@@ -1,0 +1,17 @@
+# Keep the citation tone, drop the sandhi value (text rules).
+kind: text
+id: tone-sandhi-citation
+version: "0.1.0"
+title: "Tone sandhi dropped, citation tone kept"
+basis: >-
+  Chinese dialectology often writes a tone as citation value, a minus
+  sign and the value in context (³⁴¹⁻³³). This scribe keeps the citation
+  value. Both the superscript minus (⁻) and a hyphen between digits are
+  recognised.
+classes:
+  T: "⁰¹²³⁴⁵"
+rules:
+  - id: sandhi
+    regex: "(?<=[⁰¹²³⁴⁵])[⁻-]{T}+"
+    out: ""
+    type: TS

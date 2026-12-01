@@ -1,0 +1,11 @@
+# Sound classes from CLTS (system 'cv').
+kind: soundclass
+id: soundclass-cv
+version: "0.1.0"
+title: "Consonant and vowel classes"
+system: cv
+drop: [tone]
+basis: >-
+  CLTS sound-class system 'cv' (the version pinned in the lock file).
+  Each segment is written as its class; tones are dropped. Strings without
+  spaces are split into the longest sounds that BIPA knows.

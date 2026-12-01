@@ -1,0 +1,8 @@
+case,edge,collation,scribe,loci,no_difference,design,habit,error,choice,unknown,variants,stand_in,types,stand_in_types,in_apparatus
+liu2007,"Liu, Wang and Bai (2007) → A Value = Form",archetype-liusinitic,archetype-to-liusinitic-value@0.1.0,80,38,0,11,24,5,2,37,0,"TY 26, CV 11, NT 5",,yes
+liu2007,A Value = Form → A Segments,liusinitic-form-to-segments,liusinitic-form-to-segments@0.1.1,1818,949,316,0,0,545,8,21,0,"NT 539, TS 296, SM 20, IN 8, EM 6",,yes
+liu2007,"Liu, Wang and Bai (2007) → B lists.txt, v19 (2020) (measured through A Segments)",liusinitic-asjp-v19,asjpcode-forward@0.1.1,360,,,,,,,,,,,no
+liu2007,A Segments (standing in for the printed source) compared with B Value = Form,liusinitic-asjp,asjpcode-forward@0.1.1,561,0,283,209,10,26,2,39,31,"TD 283, CV 209, MO 10, NT 7, TY 7, LX 6, MP 4, EM 2, SL 1, IN 1","TY 18, UL 11, CV 1, EM 1",yes
+liu2007,"B lists.txt, v19 (2020) → B lists.txt, v21.1 (2026)",asjp-v19-to-v21,identity,359,,,,,,,,,,,no
+liu2007,"B lists.txt, v21.1 (2026) → B Value = Form",asjp-lists-to-form,identity,561,561,0,0,0,0,0,0,0,,,yes
+liu2007,B Value = Form → B Segments,asjp-reexpansion,profile:asjp:etc/orthography.tsv,561,0,561,0,0,0,0,0,0,RE 561,,yes

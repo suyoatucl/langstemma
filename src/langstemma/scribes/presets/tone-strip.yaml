@@ -1,0 +1,15 @@
+# BIPA segments without tones.
+id: tone-strip
+version: "0.1.0"
+title: "Tones deleted"
+basis: >-
+  CLTS, BIPA transcription system. Tones are dropped; every other sound is
+  written as its BIPA grapheme, as in bipa-normalise. Use it for a
+  downstream witness that keeps the segments of its source and leaves
+  out the tones.
+drop: [tone]
+default: grapheme
+separator: " "
+boundary: " + "
+tokenise: true
+unknown: "?"

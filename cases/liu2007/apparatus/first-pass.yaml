@@ -1,0 +1,371 @@
+# First pass of the critical apparatus for the liu2007 case.
+#
+# Coder: DeepSeek-V4-Pro (an open-source generative AI agent running locally via Ollama), working for the author, who reviews every
+# entry in the review workbook. Each entry gives a type from the typology
+# and the reasons. Facets not given here take the defaults of the type.
+# "archetype_page: to check" marks entries that need the printed book.
+#
+# Witness A is lexibank/liusinitic v1.4 (Segments layer unless stated);
+# witness B is the ASJP Database v21 (lexibank/asjp v21.1, Form layer).
+
+coder: DeepSeek-V4-Pro (first pass)
+date: 2026-11-04
+
+entries:
+
+  # ---------------------------------------------------------------- Beijing
+  liu2007:liusinitic-asjp:beijing:163:
+    type: NT
+    rationale: "黑: A has ei, B writes 3i. For 谁 (WHO) A has əi and B writes ei. The two witnesses use ei and əi the other way round, so the difference is one of notation."
+  liu2007:liusinitic-asjp:beijing:1235:
+    type: NT
+    rationale: "谁: A has əi, B writes ei; see BLACK, where the two notations are swapped."
+  liu2007:liusinitic-asjp:beijing:962:
+    type: TY
+    rationale: "人 in 女人: A has ʐɛn; elsewhere A writes 人 as ʐən (男人), and B has Z3n. An internal inconsistency in A (collation within the witness)."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:beijing:1205:
+    type: MO
+    rationale: "B has 舌头 (So th3u); A has 舌 alone. B adds the suffix 头. The book may list both."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:beijing:1228:
+    type: MO
+    rationale: "A has 土地 (thu ti); B has 土 alone."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:beijing:1247:
+    type: MO
+    rationale: "B has 耳朵 (er tuo); A has 耳. In A the Form ər²¹⁴ keeps the r of erhua and the Segments drop it (type UL), so the projection gives 3."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:beijing:1251:
+    type: TY
+    rationale: "肚子: A writes 子 with an aspirated tsʰ (Value tu⁵¹ tsʰɿ⁰); B writes ci. 子 is unaspirated, so A is probably in error."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:beijing:1313:
+    type: CV
+    rationale: "月: A has ɥɛ, B writes ie. The rules give iE. One instance of ɛ written e after a glide; a candidate habit."
+  liu2007:liusinitic-asjp:beijing:1333:
+    type: CV
+    rationale: "脖: A has po, B writes puo, as B also writes 我 uo. A candidate habit: o after a labial written uo."
+  liu2007:liusinitic-asjp:beijing:1335:
+    type: TY
+    rationale: "白: A has pɛ³⁵ (Value), B has pai. The Beijing reading is pai, so A is probably in error or gives another reading."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:beijing:1392:
+    type: MO
+    rationale: "B has 虱子 (Si ci); A has 虱 alone."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:beijing:1393:
+    type: UL
+    reversible: "yes"
+    weight: separative
+    rationale: "角: A's Form tɕiɑur²¹⁴ has the r of erhua; A's Segments drop it. B has Ciaur, like the Form. B therefore does not descend from A's Segments layer."
+  liu2007:liusinitic-asjp:beijing:1439:
+    type: LX
+    rationale: "A has 游水; B has 游泳 (i3u i3N). Different words; the book may list both."
+    archetype_page: to check
+
+  # ----------------------------------------------------------------- Guilin
+  liu2007:liusinitic-asjp:guilin:227:
+    type: TY
+    rationale: "鱼: A's Value ŋ̍t²³ sɿ⁰ te³³ puts the t of 子 into the first syllable; B has n ci te. The boundary in A is probably misplaced. A's character column gives 囗 (U+56D7) where Chinese dialectology uses □ for a syllable without a known character (encoding, EN)."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:guilin:1215:
+    type: TY
+    rationale: "你: A has lio²³, B has li. Which witness errs is not clear."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:guilin:1221:
+    type: TY
+    rationale: "孔: A has kʰɤn with -n, B has khoN with a velar nasal. Which witness errs is not clear."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:guilin:1224:
+    type: TY
+    rationale: "肝: A has kuɑ⁴² without nasalisation, B has kua*. Either A lost the nasal mark or B added it."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:guilin:1277:
+    type: CV
+    rationale: "手: A has ou, B writes 3u, as B does for ou in Beijing and Harbin. The convention ou > 3u may extend to Guilin."
+
+  # ----------------------------------------------------------------- Harbin
+  liu2007:liusinitic-asjp:harbin:763:
+    type: UL
+    reversible: "yes"
+    weight: separative
+    rationale: "皮: A's Form pʰiər²⁴ has the r of erhua; A's Segments drop it. B has phier, like the Form."
+  liu2007:liusinitic-asjp:harbin:1247:
+    type: UL
+    reversible: "yes"
+    weight: separative
+    rationale: "耳: A's Form ər has the r of erhua; A's Segments drop it. B has er tuo, like the Form."
+  liu2007:liusinitic-asjp:harbin:1393:
+    type: UL
+    reversible: "yes"
+    weight: separative
+    rationale: "角: A's Form tɕiaur²¹³ has the r of erhua; A's Segments drop it. B has Ciaur, like the Form."
+  liu2007:liusinitic-asjp:harbin:1430:
+    type: UL
+    reversible: "yes"
+    weight: separative
+    rationale: "星: A's Form ɕiər⁰ has the r of erhua; A's Segments drop it. B has Sier, like the Form."
+  liu2007:liusinitic-asjp:harbin:1498:
+    type: UL
+    reversible: "yes"
+    weight: separative
+    rationale: "二: A's Form ər⁵³ has the r of erhua; A's Segments drop it. B has er, like the Form."
+
+  # ------------------------------------------------------------------- Jixi
+  liu2007:liusinitic-asjp:jixi:72:
+    type: LX
+    rationale: "A has 爪子 (co ci); B has Cio7 co, another word or compound."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:78:
+    type: MO
+    rationale: "A has 那 (na); B has no k3, 那 with the classifier 个, and o for a."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:98:
+    type: MP
+    rationale: "B's ALL t3 equals the expected reading of MANY (多 tɵ), and ALL and MANY are neighbours in B's list (items 9 and 10). A has 全部. Either a row slip in B or another word such as 都; the book decides."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:671:
+    type: MO
+    rationale: "B has 沙 without 子 (so); A has 沙子. B's so also equals MOUNTAIN 山, but only because the code merges ɔ and o, so the match is polygenetic and not a misplacement."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:962:
+    type: LX
+    rationale: "A has 女仂 (ȵy nɤ⁰); B has 5i io*, that is 女人. Different second morpheme."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1040:
+    type: TY
+    rationale: "B's HAIR is thi f, which looks like a truncated 头发 (thi fa7 in A). B's HEAD has thi fo7 / thi mo, the two words for hair. See HEAD."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1203:
+    type: TY
+    rationale: "长: A has the aspirated tɕʰ, B writes Cio* without h."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1214:
+    type: MO
+    rationale: "B has n k3, 尔 with the classifier 个; A has 尔. A's Segments also split the syllabic n̩ into n n̩ (type IN), as in Meixian FISH."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1236:
+    type: LX
+    rationale: "A has Sie7 mo; B has mo7 no. Different words for WHAT."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1251:
+    type: LX
+    rationale: "A has 肚子 (thu ci); B has vi, probably 胃 'stomach'."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1256:
+    type: MP
+    rationale: "B's HEAD has thi fo7 / thi mo, which match A's two words for HAIR (头发, 头毛). HAIR and HEAD are neighbours in B's list (items 37 and 38). A has 头 (thi). A row slip in B is likely; B's HAIR thi f looks truncated."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1287:
+    type: CV
+    rationale: "冷: A has nẽ, B writes ne*i. Jixi ROUND shows the same pattern (ẽ written e*i). A candidate habit for Jixi."
+  liu2007:liusinitic-asjp:jixi:1335:
+    type: TY
+    rationale: "白: A has pʰaʔ, B writes pho7. One instance of a written o; which witness errs is not clear."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1343:
+    type: SL
+    rationale: "B gives three forms: 5ie7 thi, 5ie7 thi khuo* and tho io*. ASJP's guidelines allow two synonyms. A gives only 太阳 (tho io), and without nasalisation on 阳, where B has io*."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1394:
+    type: MO
+    rationale: "B has 骨头 (kuo7 thi); A has 骨."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1395:
+    type: CV
+    rationale: "圆: A has ɥẽ, B writes ie*i. See Jixi COLD: ẽ written e*i."
+  liu2007:liusinitic-asjp:jixi:1403:
+    type: MP
+    rationale: "B's BITE Chie7 equals the expected reading of EAT (吃), and EAT and BITE are neighbours in B's list (items 55 and 56). A has 咬 (No). A row slip in B is likely."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1409:
+    type: MO
+    rationale: "A has 看见 (kho Cie); B has 看 (kho)."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1416:
+    type: LX
+    rationale: "A gives 跪 'kneel' for SIT (Value kʰui²¹³); B has ch3, probably 坐. The concept mapping in A, or in the book, is doubtful."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1429:
+    type: NT
+    rationale: "满: B writes ɑ̃ as a* here, but as o* in 14 other Jixi forms. The transcriber is inconsistent."
+  liu2007:liusinitic-asjp:jixi:1430:
+    type: NT
+    rationale: "星星: B writes ɑ̃ as a*, against its usual o* (see FULL). A has no nasalisation in the second syllable, where B has Sia*. B adds a second form, the*i Sia*."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:1585:
+    type: MO
+    rationale: "B has 睏觉 (khuo* ko); A has 睏."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:jixi:3626:
+    type: TY
+    rationale: "知道: B ends with a glottal stop (tie7), A does not (tie⁴⁴). Which witness errs is not clear."
+    archetype_page: to check
+
+  # ------------------------------------------------------------------ Loudi
+  liu2007:liusinitic-asjp:loudi:1392:
+    type: TY
+    rationale: "虱婆子: A has ɕe and sɿ; B writes se and ci, and gives a shorter form se bu as well. Several small differences; which witness errs is not clear."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:loudi:1408:
+    type: CV
+    rationale: "见: A has tɕjæ, B writes Ci*. The same difference appears in SEE, so it concerns the morpheme 见: a habit of B or another reading in the source."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:loudi:1409:
+    type: CV
+    rationale: "见: A has tɕjæ, B writes Ci*. See HEAR."
+    archetype_page: to check
+
+  # ---------------------------------------------------------------- Meixian
+  liu2007:liusinitic-asjp:meixian:227:
+    type: IN
+    weight: separative
+    rationale: "鱼: A's Form is n̩¹¹ but A's Segments are n n̩ ¹¹ (an extra n). B has n, like the Form. The variant belongs to A's Segments layer; B's n equals 你 only because both are n̩, so it is not a misplacement."
+  liu2007:liusinitic-asjp:meixian:1224:
+    type: TY
+    rationale: "肝: A has lon³³ with l; B has kon. Hakka 肝 begins with k, so A is probably in error."
+    archetype_page: to check
+
+  # --------------------------------------------------------------- Nanchang
+  liu2007:liusinitic-asjp:nanchang:1277:
+    type: TY
+    rationale: "手: A has ɕiu, B writes S3u. Which witness errs is not clear."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:nanchang:1380:
+    type: TY
+    rationale: "牙齿: A has ŋo⁴⁵ for 牙, B has Na. Gan 牙 usually has a, so A may be in error. A's character column gives 齒 for a syllable tsɿ⁰, which reads like 子."
+    archetype_page: to check
+
+  # ----------------------------------------------------------------- Suzhou
+  liu2007:liusinitic-asjp:suzhou:98:
+    type: CV
+    rationale: "全部: A has zjɪ, B writes zii. Before i, B writes the glide as i (also SMOKE, HEAR, SEE). A candidate habit for Suzhou: y > i / _ i."
+  liu2007:liusinitic-asjp:suzhou:670:
+    type: NT
+    rationale: "根: A has kən, B writes k3N. A notation difference in the nasal coda."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:suzhou:778:
+    type: CV
+    rationale: "烟: A has jɪ, B writes ii. See ALL."
+  liu2007:liusinitic-asjp:suzhou:1247:
+    type: CV
+    rationale: "耳朵: A has the syllabic ɲ, B writes 5i. A candidate habit: syllabic nasals written with a vowel (compare Wenzhou RAIN)."
+  liu2007:liusinitic-asjp:suzhou:1286:
+    type: NT
+    rationale: "热: A has ɲjɛʔ, B writes 5i37 (ə). A notation difference for the vowel."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:suzhou:1287:
+    type: TY
+    rationale: "冷: A has la²³¹ without nasalisation, B has la*. Suzhou 冷 is usually nasalised, so A may have lost the mark."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:suzhou:1408:
+    type: CV
+    rationale: "见: A has tɕjɪ, B writes Cii. See ALL."
+  liu2007:liusinitic-asjp:suzhou:1409:
+    type: TY
+    weight: conjunctive
+    rationale: "看见: A's Value writes 看 as køʰ, with the aspiration mark after the vowel; A's Segments move it (kʰ ø). B writes ke without h. If the book prints køʰ, both witnesses reflect the same misprint, which would be evidence that both descend from the book. 见 also shows Cii (see ALL)."
+    archetype_page: to check
+
+  # ---------------------------------------------------------------- Wenzhou
+  liu2007:liusinitic-asjp:wenzhou:1233:
+    type: IN
+    weight: separative
+    rationale: "黄昏: A's Form gives 黄 as a syllabic ɦ (ɦ³⁴¹⁻³³), but A's Segments read ɦ w ɔ, so the two layers of A disagree. B has ha Si."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:wenzhou:1395:
+    type: MP
+    rationale: "B's ROUND yi bu equals B's ALL (全部). A has 圆 jy³⁴¹. In Wenzhou 圆 and 全 are homophones, so the transcriber may have taken the entry for 全部. The two items are not neighbours in B's list (98 and 9)."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:wenzhou:1439:
+    type: CV
+    rationale: "游: A has jeu, B writes yieu. See CLOUD: an initial glide written yi. A candidate habit for Wenzhou."
+  liu2007:liusinitic-asjp:wenzhou:1446:
+    type: TY
+    rationale: "来: A has lo⁰, B has le. Which witness errs is not clear."
+    archetype_page: to check
+  liu2007:liusinitic-asjp:wenzhou:1489:
+    type: CV
+    rationale: "云: A has ɥoŋ, B writes yioN. See SWIM."
+  liu2007:liusinitic-asjp:wenzhou:2108:
+    type: CV
+    rationale: "雨: A has the syllabic v, B writes vu. Compare Suzhou EAR: syllabic consonants written with a vowel."
+
+  # ===================================================================
+  # Inside witness A: from the Form column to the Segments column
+  # (collation liusinitic-form-to-segments; scribe
+  # scribes/liusinitic-segments.yaml). The text rules explain 1,797 of
+  # 1,818 loci; these are the 21 they leave.
+  # ===================================================================
+
+  liu2007:liusinitic-form-to-segments:beijing:239:
+    type: IN
+    rationale: "花儿: the Form xuɐr⁵⁵ is an erhua syllable. The Segments give x w a, the syllable 花 without erhua; the erhua rule alone would keep ɐ. raw/liusinitic.tsv has IPA xwa⁵⁵ and TOKENS x w a, so the editors wrote the base syllable."
+  liu2007:liusinitic-form-to-segments:beijing:1204:
+    type: IN
+    rationale: "树皮儿: the Form pʰiər³⁵ is an erhua syllable. The Segments give pʰ i, the syllable 皮 without erhua. raw/liusinitic.tsv itself disagrees: IPA pʰjə³⁵, TOKENS pʰ i."
+  liu2007:liusinitic-form-to-segments:guilin:619:
+    type: IN
+    rationale: "The Form has tɤn; the Segments have t ɤ ŋ. The same change appears in WIND and SEW (fɤn written f ɤ ŋ), but the Segments keep ɤn in SKY (kʰɤn) and NOSE (kʰɤn). Which final the book prints decides whether the Form or the Segments differ from it."
+    archetype_page: to check
+  liu2007:liusinitic-form-to-segments:guilin:960:
+    type: IN
+    rationale: "风: the Form has fɤn; the Segments have f ɤ ŋ. See ANIMAL."
+    archetype_page: to check
+  liu2007:liusinitic-form-to-segments:guilin:1457:
+    type: IN
+    rationale: "缝: the Form has fɤn; the Segments have f ɤ ŋ. See ANIMAL."
+    archetype_page: to check
+  liu2007:liusinitic-form-to-segments:guilin:1215:
+    type: NT
+    rationale: "你: the Form has lio²³; the Segments keep io as one segment (l io), where the glide rule gives l j o. In 7 of 8 Guilin forms the Segments write i before o as j (FLOW l j ou)."
+  liu2007:liusinitic-form-to-segments:guilin:1313:
+    type: IN
+    rationale: "月亮: the Form begins with l (lye⁵⁵); the Segments have no l (ɥ e). Either the Form repeats the l of 亮 by a slip and the editors corrected it, or the editors dropped it. The book decides."
+    archetype_page: to check
+  liu2007:liusinitic-form-to-segments:jixi:136:
+    type: IN
+    rationale: "尔: the Form has the syllabic n̩; the Segments have n n̩, an extra n. raw/words.tsv segments it n n̩ ∼ with the structure i n c t, so the editors gave the syllable an initial. The same split appears in Jixi THIS and FLOWER and in Meixian FISH and NOT, but not in Meixian YOU (n̩)."
+  liu2007:liusinitic-form-to-segments:jixi:239:
+    type: IN
+    rationale: "花儿: the Form has n̩⁰ for 儿; the Segments have n n̩. See HERE."
+  liu2007:liusinitic-form-to-segments:jixi:1214:
+    type: IN
+    rationale: "尔: the Form has n̩²¹³; the Segments have n n̩. See HERE."
+  liu2007:liusinitic-form-to-segments:jixi:1221:
+    type: IN
+    rationale: "孔: the Form has kʰɑ̃; the Segments have kʰ u ɑ̃. B also has u (khuo*). So either the Form lost u and the editors restored it, or the editors added it. The book decides; if it prints kʰuɑ̃, the omission belongs to the Form."
+    archetype_page: to check
+  liu2007:liusinitic-form-to-segments:jixi:1233:
+    type: NT
+    rationale: "夜: the Form has io³¹; the Segments write two vowels (i o), where the glide rule gives j o. Elsewhere in Jixi i before o is j (BURN ɕ j o)."
+  liu2007:liusinitic-form-to-segments:loudi:244:
+    type: NT
+    rationale: "The Form has ɕio; the Segments keep io as one segment (ɕ io). Loudi writes io as one segment in 5 forms (also GREASE, HAND, WALK, FLESH) and as j o in 6 (FOOT d j o, CUT tɕ j o, FLOW l j o), so the notation is not consistent."
+  liu2007:liusinitic-form-to-segments:loudi:323:
+    type: NT
+    rationale: "The Form has nio; the Segments keep io as one segment. See LEFT SIDE."
+  liu2007:liusinitic-form-to-segments:loudi:1277:
+    type: NT
+    rationale: "手: the Form has ɕio; the Segments keep io as one segment. See LEFT SIDE."
+  liu2007:liusinitic-form-to-segments:loudi:1443:
+    type: NT
+    rationale: "The Form has tɕio; the Segments keep io as one segment. See LEFT SIDE."
+  liu2007:liusinitic-form-to-segments:loudi:2259:
+    type: NT
+    rationale: "肉: the Form has nio; the Segments keep io as one segment. See LEFT SIDE."
+  liu2007:liusinitic-form-to-segments:meixian:227:
+    type: IN
+    rationale: "鱼: the Form has n̩¹¹; the Segments have n n̩ (raw/words.tsv: n n̩ ∼, structure i n c t). Meixian YOU, also n̩¹¹ in the Form, keeps n̩ alone. See Jixi HERE. On the edge to ASJP, B has n, like the Form."
+  liu2007:liusinitic-form-to-segments:meixian:1240:
+    type: IN
+    rationale: "不: the Form has m̩¹¹; the Segments have m m̩. See Jixi HERE."
+  liu2007:liusinitic-form-to-segments:suzhou:1409:
+    type: IN
+    rationale: "看: the Form writes the aspiration after the vowel (køʰ); the Segments move it to the consonant (kʰ ø). The editors corrected an evident slip, in the Value or in the book. See this locus on the edge to ASJP, where B has ke without h."
+    archetype_page: to check
+  liu2007:liusinitic-form-to-segments:wenzhou:1233:
+    type: IN
+    rationale: "黄昏: the Form gives 黄 as a syllabic ɦ; the Segments give ɦ w ɔ. raw/words.tsv (ɦ ³³/³⁴¹) and raw/words-new.tsv (ɦ ³⁴¹) still have the syllabic ɦ; raw/liusinitic.tsv, from which the CLDF Segments come, has ɦ w ɔ. So the editors replaced the syllabic form in that file. B has ha Si."
+    archetype_page: to check

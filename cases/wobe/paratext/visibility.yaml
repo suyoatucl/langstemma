@@ -1,0 +1,70 @@
+# Visibility audit of the witnesses of the wobe case (README, section 1.7).
+# Descriptive only; no ranking. For each criterion: yes, partial or no,
+# with a note on where the witness says it (or does not).
+#
+# Checked by DeepSeek-V4-Pro (first pass), 2026-11-29; reviewed by the author, 2026-11-29.
+# Sources read: for ASJP (v21.1), cldf/README.md, cldf/cldf-metadata.json,
+# cldf/sources.bib (entry 11334), cldf/languages.csv, cldf/forms.csv,
+# raw/sources.csv and the Zenodo record of v21 (DataCite); for the Hugging
+# Face dataset, README.md (the dataset card) and data.jsonl at revision
+# ba9435b, and the file list of the repository (Hugging Face API).
+
+checked_by: DeepSeek-V4-Pro (first pass)
+reviewed_by: the author
+reviewed_on: 2026-11-29
+date: 2026-11-29
+
+criteria:
+  transcription: "The transcription system is stated"
+  unencoded: "Information that is not encoded is stated (for example tones)"
+  upstream: "The upstream witness and its version are stated"
+  authors: "The printed source and all its authors are stated"
+  licence: "The licence is stated in relation to the terms of the upstream source"
+  transformations: "The transformations from the source are described"
+
+witnesses:
+  asjp:
+    label: "ASJP v21.1 (the list WOBE)"
+    cited_authors: "Hofer, Verena and Link, Christa"
+    cited_in: "cldf/sources.bib (entry 11334); raw/sources.csv"
+    transcription:
+      value: partial
+      note: "As for the whole release: the Segments are described as BIPA (TRANSCRIPTION.md), but the ASJP code of the Form column is not described in the release."
+    unencoded:
+      value: "no"
+      note: "Nothing in the release says that ASJP code leaves out tone, length and the like. ASJP code has no symbols for tone, so the list records none."
+    upstream:
+      value: "yes"
+      note: "The list cites the data sheet (authors, year, title, editor, publisher) in sources.bib and raw/sources.csv, and its transcriber, Viveka Velupillai, in cldf/languages.csv and raw/sources.csv (VV). The Zenodo record of v21 lists her as a data collector."
+    authors:
+      value: "yes"
+      note: "Both authors are cited. The editor of the volume, M. E. Kropp Dakubu, is named in the title field."
+    licence:
+      value: "no"
+      note: "The dataset is CC BY 4.0. The terms of the printed data sheet are not mentioned."
+    transformations:
+      value: partial
+      note: "As for the whole release: FORMS.md and etc/orthography.tsv describe the CLDF conversion and the re-expansion into BIPA. The transcription from the data sheet into ASJP code is not described."
+
+  hf-wobe-asjp:
+    label: "Hugging Face: TheReinventGuy/wobe-asjp-wordlist"
+    cited_authors: "Hofer and Link (1980)"
+    cited_in: "README.md (the dataset card), row 'Source publication'"
+    transcription:
+      value: "yes"
+      note: "The card says that the forms are an 'ASJP phonological transcription, not the current Wobé practical orthography', and that converting them into the orthography of a project needs review by a Wobé linguist. It does not describe ASJP code or point to a description."
+    unencoded:
+      value: "no"
+      note: "The card does not say what ASJP code leaves out, such as tone."
+    upstream:
+      value: partial
+      note: "The card names the ASJP web page of the list (https://asjp.clld.org/languages/WOBE) but no version of ASJP and no date of download. It says that the downloaded ASJP record is kept 'in the project repository' without naming that repository; the dataset's own repository holds only the card and data.jsonl. The transcriber is not named."
+    authors:
+      value: "yes"
+      note: "The card cites 'Hofer and Link (1980), West African language data sheets, vol. 2': both authors, by surname. The title of the data sheet, the editor of the volume and the publisher are not given."
+    licence:
+      value: "yes"
+      note: "The card gives 'CC BY 4.0 for the ASJP database', the licence of its upstream witness. It does not name the editors of the database, and it does not mention the terms of the printed data sheet."
+    transformations:
+      value: partial
+      note: "The card says that data.jsonl gives one row per ASJP concept so that the Hugging Face viewer and datasets.load_dataset() can read it, and that there are 30 rows. It does not say that the 10 items without data were left out or that synonyms stay in one cell."

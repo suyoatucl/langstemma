@@ -1,0 +1,55 @@
+collation,doculect,concept_1,gloss_1,concept_2,gloss_2,upstream_1,upstream_2,shared_downstream,class
+liusinitic-asjp,beijing,227,*fish,1493,*one,y ³⁵,i ⁵⁵,i,merger
+liusinitic-asjp,beijing,227,*fish,2108,rain,y ³⁵,y ²¹³,i,tone
+liusinitic-asjp,beijing,948,*water,1585,sleep,ʂ w ei ²¹³,ʂ w ei ⁵¹,Suei,tone
+liusinitic-asjp,beijing,1336,eat,1371,*knee,ʈʂʰ ʅ ⁵⁵,tɕʰ i ⁵⁵,Chi,merger
+liusinitic-asjp,beijing,1493,*one,2108,rain,i ⁵⁵,y ²¹³,i,merger
+liusinitic-asjp,guilin,221,*fire,1401,*drink,x w o ²³,x w o ⁵⁵,xuo,tone
+liusinitic-asjp,guilin,1493,*one,1498,*two,i ⁵⁵,i ²¹,i,tone
+liusinitic-asjp,harbin,227,*fish,1493,*one,y ²⁴,i ⁴⁴,i,merger
+liusinitic-asjp,jixi,98,all,1198,many,tɕʰ ɥ ẽ ⁴⁴ + pʰ u ³¹,t ɵ ⁵⁵,t3,other
+liusinitic-asjp,jixi,639,*mountain,671,sand,s ɔ ⁴⁴,s o ⁵⁵ + ts ɿ ⁰,so,other
+liusinitic-asjp,jixi,683,*person,1489,cloud,j ɑ̃ ⁴⁴,ɥ ɑ̃ ⁴⁴,io*,merger
+liusinitic-asjp,jixi,906,*tree,948,*water,ɕ y ³¹,ɕ y ²¹³,Si,tone
+liusinitic-asjp,jixi,1035,good,1401,*drink,x ɤ ²¹³,x ɤ ⁵⁵,xo,tone
+liusinitic-asjp,jixi,1277,*hand,1494,*die,s i ²¹³,s ɿ ²¹³,si,merger
+liusinitic-asjp,jixi,1336,eat,1403,bite,tɕʰ j e ʔ ³²,ŋ ɤ ²¹³,Chie7,other
+liusinitic-asjp,loudi,227,*fish,1493,*one,y ¹³,i ¹³,i,merger
+liusinitic-asjp,meixian,227,*fish,1215,*you,n n̩ ¹¹,n̩ ¹¹,n,other
+liusinitic-asjp,nanchang,1402,*breasts,1446,*come,l ai ²¹³,l ai ⁴⁵,lai,tone
+liusinitic-asjp,suzhou,639,*mountain,2102,burn,s e̞ ⁴⁴,s æ ⁴⁴,sE,merger
+liusinitic-asjp,suzhou,671,sand,1236,what,s o ⁴⁴,s ɑ ⁴¹²,so,merger
+liusinitic-asjp,suzhou,1277,*hand,1494,*die,s ʏ ⁵²,s i ⁵²,si,merger
+liusinitic-asjp,wenzhou,78,that,163,black,h e ²⁴,h e ⁴¹,he,tone
+liusinitic-asjp,wenzhou,98,all,1395,round,j y ³⁴¹ + b u ²⁴,j y ³⁴¹,yibu,other
+liusinitic-asjp,wenzhou,221,*fire,1240,not,f u ²⁴²,f u ²⁴,fu,tone
+liusinitic-asjp,wenzhou,639,*mountain,1417,kill,s a ⁴⁴,s a ⁴¹,sa,tone
+liusinitic-asjp,wenzhou,670,root,1394,*bone,k y ⁴⁴ / dʑ ɥ ɔ ³⁴¹,k y ⁴² + d ɤu ³⁴¹ / k y ⁴¹,ki,tone
+liusinitic-asjp,wenzhou,948,*water,1494,*die,s ɿ ²⁴,s ɿ ²⁴²,si,tone
+liusinitic-asjp,wenzhou,1202,big,1256,head,d ɤu ²²,d ɤu ³⁴¹,dou,tone
+liusinitic-asjp,wenzhou,1209,*I,1498,*two,ŋ̍ ²⁴,l j ə ²¹ / ŋ̍ ²²,N,tone
+liusinitic-asjp,wenzhou,1215,*you,1286,hot,ɲ i ²⁴,ɲ i ²¹,5i,tone
+liusinitic-asjp,wenzhou,1224,*liver,1394,*bone,k y ⁴⁴,k y ⁴² + d ɤu ³⁴¹ / k y ⁴¹,ki,tone
+liusinitic-asjp,wenzhou,1246,small,1392,*louse,s ai ²⁴,s ai ⁴¹,sai,tone
+liusinitic-asjp,wenzhou,1287,cold,1498,*two,l j ɛ ²⁴²,l j ə ²¹ / ŋ̍ ²²,liE,other
+liusinitic-asjp,wenzhou,1394,*bone,1398,dry,k y ⁴² + d ɤu ³⁴¹ / k y ⁴¹,s ə ⁵¹ / k y ⁴⁴,ki,tone
+liusinitic-asjp,wenzhou,1401,*drink,1447,give,h a ⁴¹,h a ⁵¹,ha,tone
+liusinitic-asjp-v19,beijing,227,fish,1493,one,y ³⁵,i ⁵⁵,i,merger
+liusinitic-asjp-v19,beijing,1247,ear,1498,two,ə ²¹⁴,ə ⁵¹ / l j ɑ ŋ ²¹⁴,er,tone
+liusinitic-asjp-v19,guilin,221,fire,1401,drink,x w o ²³,x w o ⁵⁵,xuo,tone
+liusinitic-asjp-v19,guilin,1493,one,1498,two,i ⁵⁵,i ²¹,i,tone
+liusinitic-asjp-v19,harbin,227,fish,1493,one,y ²⁴,i ⁴⁴,i,merger
+liusinitic-asjp-v19,jixi,906,tree,948,water,ɕ y ³¹,ɕ y ²¹³,Si,tone
+liusinitic-asjp-v19,jixi,1277,hand,1494,die,s i ²¹³,s ɿ ²¹³,si,merger
+liusinitic-asjp-v19,loudi,227,fish,1493,one,y ¹³,i ¹³,i,merger
+liusinitic-asjp-v19,meixian,227,fish,1215,you,n n̩ ¹¹,n̩ ¹¹,n,other
+liusinitic-asjp-v19,nanchang,1402,breast,1446,come,l ai ²¹³,l ai ⁴⁵,lai,tone
+liusinitic-asjp-v19,suzhou,1277,hand,1494,die,s ʏ ⁵²,s i ⁵²,si,merger
+liusinitic-asjp-v19,wenzhou,948,water,1494,die,s ɿ ²⁴,s ɿ ²⁴²,si,tone
+liusinitic-asjp-v19,wenzhou,1209,I,1498,two,ŋ̍ ²⁴,l j ə ²¹ / ŋ̍ ²²,N,tone
+liusinitic-asjp-v19,wenzhou,1224,liver,1394,bone,k y ⁴⁴,k y ⁴² + d ɤu ³⁴¹ / k y ⁴¹,ki,tone
+liusinitic-form-to-segments,beijing,1301,foot,1393,horn,tɕiɑu²¹⁴,tɕiɑur²¹⁴,tɕjɑu²¹⁴,merger
+liusinitic-form-to-segments,harbin,78,that,1937,there,na⁵³,nar⁵³,na⁵³,merger
+liusinitic-form-to-segments,harbin,136,here,1214,this,tʂɤ⁵³ li⁰ / tʂɤ⁵³ kar⁴⁴ / tʂɤr⁵³,tʂɤ⁵³,ʈʂɤ⁵³,merger
+liusinitic-form-to-segments,harbin,906,tree,1356,count [noun],ʂu⁵³,ʂur⁵³,ʂu⁵³,merger
+liusinitic-form-to-segments,harbin,1301,foot,1393,horn,tɕiau²¹³ / tɕiau²¹³⁻²¹ ia⁴⁴ tsɿ⁰,tɕiaur²¹³,tɕjau²¹³,merger

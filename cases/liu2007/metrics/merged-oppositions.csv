@@ -1,0 +1,120 @@
+collation,doculect,written,upstream,segments,weight
+liusinitic-asjp,beijing,o,"ɑ x9, o x5, ɤ x4",3,18
+liusinitic-asjp,beijing,i,"i x13, y x5",2,18
+liusinitic-asjp,beijing,S,"ʂ x13, ɕ x5",2,18
+liusinitic-asjp,beijing,3,"ə x8, ʅ x5, ɿ x5",3,18
+liusinitic-asjp,beijing,y,"j x12, ɥ x2",2,14
+liusinitic-asjp,beijing,ou,"ou x7, ɑu x5",2,12
+liusinitic-asjp,beijing,a,"a x8, a̠ x3",2,11
+liusinitic-asjp,beijing,C,"tɕ x6, ʈʂ x3",2,9
+liusinitic-asjp,beijing,Ch,"ʈʂʰ x3, tɕʰ x1",2,4
+liusinitic-asjp,beijing,(dropped),"³⁵ x25, ⁵¹ x22, ⁵⁵ x16, ²¹³ x15, ²¹⁴ x13, ⁰ x9",6,100
+liusinitic-asjp,guilin,i,"i x7, y x3",2,10
+liusinitic-asjp,guilin,o,"o x4, ɤ x3, ɑ x2",3,9
+liusinitic-asjp,guilin,y,"j x6, ɥ x1",2,7
+liusinitic-asjp,guilin,N,"ŋ x5, ŋ̍ x1",2,6
+liusinitic-asjp,guilin,ou,"ou x1, ɑu x1",2,2
+liusinitic-asjp,guilin,(dropped),"²³ x19, ²² x15, ⁴² x10, ⁵⁵ x9, ²¹ x6, ⁰ x1, ³³ x1, ²⁵ x1",8,62
+liusinitic-asjp,harbin,3,"ə x7, ɿ x6, ʅ x3",3,16
+liusinitic-asjp,harbin,S,"ʂ x8, ɕ x7",2,15
+liusinitic-asjp,harbin,y,"j x13, ɥ x1",2,14
+liusinitic-asjp,harbin,i,"i x10, y x1",2,11
+liusinitic-asjp,harbin,o,"o x4, ɤ x3",2,7
+liusinitic-asjp,harbin,(dropped),"²¹³ x21, ⁰ x18, ⁵³ x14, ⁴⁴ x11, ²⁴ x9",5,73
+liusinitic-asjp,jixi,y,"j x28, ɥ x10",2,38
+liusinitic-asjp,jixi,o,"ɤ x12, ɔ x11, o x11, ɑ x1",4,35
+liusinitic-asjp,jixi,o*,"ɑ̃ x18, õ x5",2,23
+liusinitic-asjp,jixi,i,"i x11, y x7",2,18
+liusinitic-asjp,jixi,3,"ɿ x11, ɵ x5",2,16
+liusinitic-asjp,jixi,n,"n x11, n̩ x3",2,14
+liusinitic-asjp,jixi,(dropped),"²¹³ x37, ⁴⁴ x22, ³² x20, ⁵⁵ x16, ⁰ x10, ³¹ x10, ³⁵ x10, ²³ x1",8,126
+liusinitic-asjp,loudi,o,"ɤ x9, ɔ x6, o x2",3,17
+liusinitic-asjp,loudi,i,"i x8, y x4",2,12
+liusinitic-asjp,loudi,N,"ŋ x5, ŋ̍ x2",2,7
+liusinitic-asjp,loudi,n,"n x5, n̩ x1",2,6
+liusinitic-asjp,loudi,c,"ts x3, dz x2",2,5
+liusinitic-asjp,loudi,(dropped),"¹³ x21, ⁴² x13, ³⁵ x9, ⁰ x8, ⁴⁴ x8, ¹¹ x6",6,65
+liusinitic-asjp,meixian,n,"n x15, n̩ x2",2,17
+liusinitic-asjp,meixian,3,"ɿ x3, ə x1",2,4
+liusinitic-asjp,meixian,(dropped),"¹¹ x16, ³³ x12, ³¹ x9, ⁵³ x8, ¹ x7, ⁵ x4, ⁰ x4, ⁵⁵ x1",8,61
+liusinitic-asjp,nanchang,o,"o x11, ɔ x4",2,15
+liusinitic-asjp,nanchang,y,"j x13, ɥ x1",2,14
+liusinitic-asjp,nanchang,n,"n x12, n̩ x1",2,13
+liusinitic-asjp,nanchang,3,"ɿ x6, ɨ x2, ə x2, ɵ x2",4,12
+liusinitic-asjp,nanchang,(dropped),"²¹³ x18, ⁰ x14, ⁴⁵ x8, ⁵ x7, ⁴² x7, ²¹ x6, ² x2, ²⁴ x1",8,63
+liusinitic-asjp,suzhou,i,"i x24, ʏ x10, ɪ x4, y x3",4,41
+liusinitic-asjp,suzhou,y,"j x26, ɥ x2",2,28
+liusinitic-asjp,suzhou,3,"ə x20, ʯ x5, ɿ x3",3,28
+liusinitic-asjp,suzhou,o,"ɑ x12, o x10",2,22
+liusinitic-asjp,suzhou,e,"e̞ x8, ø x7",2,15
+liusinitic-asjp,suzhou,h,"ɦ x8, h x6",2,14
+liusinitic-asjp,suzhou,E,"æ x11, ɛ x1",2,12
+liusinitic-asjp,suzhou,N,"ŋ x8, ŋ̍ x1",2,9
+liusinitic-asjp,suzhou,(dropped),"¹³ x35, ²³¹ x26, ⁴⁴ x24, ⁵² x19, ⁴ x18, ²³ x13, ⁴¹² x9, ⁰ x3",8,147
+liusinitic-asjp,wenzhou,N,"ŋ x18, ŋ̍ x8",2,26
+liusinitic-asjp,wenzhou,y,"j x22, ɥ x3",2,25
+liusinitic-asjp,wenzhou,o,"o x11, ɔ x10",2,21
+liusinitic-asjp,wenzhou,i,"y x11, i x10",2,21
+liusinitic-asjp,wenzhou,3,"ɿ x14, ə x6",2,20
+liusinitic-asjp,wenzhou,e,"e x8, ø x3",2,11
+liusinitic-asjp,wenzhou,ei,"ei x7, øy x4",2,11
+liusinitic-asjp,wenzhou,h,"h x7, ɦ x3",2,10
+liusinitic-asjp,wenzhou,(dropped),"³⁴¹ x33, ²⁴ x24, ⁴⁴ x24, ⁴¹ x19, ²⁴² x18, ²¹ x11, ²² x8, ⁰ x7, ⁵¹ x4, ³¹ x1, ⁴² x1",11,150
+liusinitic-asjp-v19,beijing,i,"i x11, y x1",2,12
+liusinitic-asjp-v19,beijing,S,"ʂ x8, ɕ x4",2,12
+liusinitic-asjp-v19,beijing,3,"ə x4, ʅ x3, ɿ x3",3,10
+liusinitic-asjp-v19,beijing,o,"ɑ x4, o x3, ɤ x2",3,9
+liusinitic-asjp-v19,beijing,y,"j x8, ɥ x1",2,9
+liusinitic-asjp-v19,beijing,a,"a x5, a̠ x1",2,6
+liusinitic-asjp-v19,beijing,ou,"ou x3, ɑu x1",2,4
+liusinitic-asjp-v19,beijing,Ch,"tɕʰ x1, ʈʂʰ x1",2,2
+liusinitic-asjp-v19,beijing,(dropped),"³⁵ x12, ⁵⁵ x10, ²¹⁴ x9, ⁵¹ x9, ²¹³ x9, ⁰ x5",6,54
+liusinitic-asjp-v19,guilin,i,"i x7, y x3",2,10
+liusinitic-asjp-v19,guilin,o,"o x4, ɤ x3, ɑ x2",3,9
+liusinitic-asjp-v19,guilin,y,"j x6, ɥ x1",2,7
+liusinitic-asjp-v19,guilin,N,"ŋ x5, ŋ̍ x1",2,6
+liusinitic-asjp-v19,guilin,ou,"ou x1, ɑu x1",2,2
+liusinitic-asjp-v19,guilin,(dropped),"²³ x19, ²² x15, ⁴² x10, ⁵⁵ x9, ²¹ x6, ⁰ x1, ³³ x1, ²⁵ x1",8,62
+liusinitic-asjp-v19,harbin,3,"ə x7, ɿ x6, ʅ x3",3,16
+liusinitic-asjp-v19,harbin,S,"ʂ x8, ɕ x7",2,15
+liusinitic-asjp-v19,harbin,y,"j x13, ɥ x1",2,14
+liusinitic-asjp-v19,harbin,i,"i x10, y x1",2,11
+liusinitic-asjp-v19,harbin,o,"o x4, ɤ x3",2,7
+liusinitic-asjp-v19,harbin,(dropped),"²¹³ x21, ⁰ x18, ⁵³ x14, ⁴⁴ x11, ²⁴ x9",5,73
+liusinitic-asjp-v19,jixi,y,"j x17, ɥ x4",2,21
+liusinitic-asjp-v19,jixi,o,"ɔ x8, o x7, ɤ x2, ɑ x1",4,18
+liusinitic-asjp-v19,jixi,o*,"ɑ̃ x9, õ x1",2,10
+liusinitic-asjp-v19,jixi,3,"ɿ x7, ɵ x2",2,9
+liusinitic-asjp-v19,jixi,i,"i x6, y x3",2,9
+liusinitic-asjp-v19,jixi,n,"n x3, n̩ x2",2,5
+liusinitic-asjp-v19,jixi,(dropped),"²¹³ x16, ⁴⁴ x10, ³² x10, ³⁵ x7, ⁵⁵ x7, ³¹ x5, ⁰ x5",7,60
+liusinitic-asjp-v19,loudi,o,"ɤ x9, ɔ x6, o x2",3,17
+liusinitic-asjp-v19,loudi,i,"i x8, y x4",2,12
+liusinitic-asjp-v19,loudi,N,"ŋ x5, ŋ̍ x2",2,7
+liusinitic-asjp-v19,loudi,n,"n x5, n̩ x1",2,6
+liusinitic-asjp-v19,loudi,c,"ts x3, dz x2",2,5
+liusinitic-asjp-v19,loudi,(dropped),"¹³ x21, ⁴² x13, ³⁵ x9, ⁰ x8, ⁴⁴ x8, ¹¹ x6",6,65
+liusinitic-asjp-v19,meixian,n,"n x15, n̩ x2",2,17
+liusinitic-asjp-v19,meixian,3,"ɿ x3, ə x1",2,4
+liusinitic-asjp-v19,meixian,(dropped),"¹¹ x16, ³³ x12, ³¹ x9, ⁵³ x8, ¹ x7, ⁵ x4, ⁰ x4, ⁵⁵ x1",8,61
+liusinitic-asjp-v19,nanchang,o,"o x11, ɔ x4",2,15
+liusinitic-asjp-v19,nanchang,y,"j x13, ɥ x1",2,14
+liusinitic-asjp-v19,nanchang,n,"n x12, n̩ x1",2,13
+liusinitic-asjp-v19,nanchang,3,"ɿ x6, ɨ x2, ə x2, ɵ x2",4,12
+liusinitic-asjp-v19,nanchang,(dropped),"²¹³ x18, ⁰ x14, ⁴⁵ x8, ⁵ x7, ⁴² x7, ²¹ x6, ² x2, ²⁴ x1",8,63
+liusinitic-asjp-v19,suzhou,i,"i x10, ʏ x7, ɪ x2",3,19
+liusinitic-asjp-v19,suzhou,3,"ə x9, ɿ x3, ʯ x3",3,15
+liusinitic-asjp-v19,suzhou,y,"j x11, ɥ x1",2,12
+liusinitic-asjp-v19,suzhou,e,"e̞ x4, ø x4",2,8
+liusinitic-asjp-v19,suzhou,o,"ɑ x7, o x1",2,8
+liusinitic-asjp-v19,suzhou,N,"ŋ x4, ŋ̍ x1",2,5
+liusinitic-asjp-v19,suzhou,h,"h x2, ɦ x2",2,4
+liusinitic-asjp-v19,suzhou,(dropped),"¹³ x16, ²³¹ x12, ⁵² x9, ⁴⁴ x8, ⁴ x8, ⁴¹² x5, ²³ x4, ⁰ x2",8,64
+liusinitic-asjp-v19,wenzhou,N,"ŋ x9, ŋ̍ x5",2,14
+liusinitic-asjp-v19,wenzhou,i,"y x5, i x4",2,9
+liusinitic-asjp-v19,wenzhou,3,"ɿ x8, ə x1",2,9
+liusinitic-asjp-v19,wenzhou,e,"e x4, ø x2",2,6
+liusinitic-asjp-v19,wenzhou,ei,"ei x3, øy x2",2,5
+liusinitic-asjp-v19,wenzhou,o,"o x4, ɔ x1",2,5
+liusinitic-asjp-v19,wenzhou,h,"ɦ x1, h x1",2,2
+liusinitic-asjp-v19,wenzhou,(dropped),"³⁴¹ x13, ²⁴² x9, ⁴⁴ x8, ²⁴ x8, ⁴¹ x7, ²¹ x6, ²² x4, ⁰ x3, ⁵¹ x1, ³¹ x1, ⁴² x1",11,61

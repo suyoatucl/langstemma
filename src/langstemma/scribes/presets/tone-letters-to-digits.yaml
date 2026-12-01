@@ -1,0 +1,12 @@
+# Chao tone letters to superscript digits (text rules).
+kind: text
+id: tone-letters-to-digits
+version: "0.1.0"
+title: "Tone letters to tone digits"
+basis: "Chao (1930) tone letters, from high (˥, 5) to low (˩, 1)."
+rules:
+  - {id: "˥", regex: "˥", out: "⁵", type: NT}
+  - {id: "˦", regex: "˦", out: "⁴", type: NT}
+  - {id: "˧", regex: "˧", out: "³", type: NT}
+  - {id: "˨", regex: "˨", out: "²", type: NT}
+  - {id: "˩", regex: "˩", out: "¹", type: NT}

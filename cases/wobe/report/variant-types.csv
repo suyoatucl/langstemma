@@ -1,0 +1,5 @@
+case,edge,collation,scribe,loci,no_difference,design,habit,error,choice,unknown,variants,stand_in,types,stand_in_types,in_apparatus
+wobe,"Hofer and Link (1980) → ASJP lists.txt, v19 (2020)",,,,,,,,,,,,,,no
+wobe,"ASJP lists.txt, v19 (2020) → ASJP lists.txt, v21.1 (2026)",asjp-v19-to-v21,identity,30,,,,,,,,,,,no
+wobe,"ASJP lists.txt, v19 (2020) → ASJP website, version not stated",,,,,,,,,,,,,,no
+wobe,"ASJP website, version not stated → HF data.jsonl (2026) (measured through ASJP lists.txt, v21.1 (2026))",asjp-hf,identity,30,30,0,0,0,0,0,0,0,,,yes

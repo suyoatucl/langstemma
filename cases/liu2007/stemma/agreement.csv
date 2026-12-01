@@ -1,0 +1,16 @@
+layer_1,layer_2,informative_loci,same_class,different_class
+liusinitic:Form,liusinitic:Segments,104,83,21
+liusinitic:Form,asjp-v19:lists,44,3,41
+liusinitic:Form,asjp-lists:lists,81,10,71
+liusinitic:Form,asjp:Form,81,10,71
+liusinitic:Form,asjp:Segments,81,10,71
+liusinitic:Segments,asjp-v19:lists,44,5,39
+liusinitic:Segments,asjp-lists:lists,81,13,68
+liusinitic:Segments,asjp:Form,81,13,68
+liusinitic:Segments,asjp:Segments,81,13,68
+asjp-v19:lists,asjp-lists:lists,44,27,17
+asjp-v19:lists,asjp:Form,44,27,17
+asjp-v19:lists,asjp:Segments,44,27,17
+asjp-lists:lists,asjp:Form,81,81,0
+asjp-lists:lists,asjp:Segments,81,81,0
+asjp:Form,asjp:Segments,81,81,0

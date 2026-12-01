@@ -1,0 +1,16 @@
+# IPA as written, normalised to BIPA graphemes (CLTS).
+id: bipa-normalise
+version: "0.1.0"
+title: "IPA as written to BIPA"
+basis: >-
+  CLTS, BIPA transcription system (the version pinned in the lock file).
+  Every sound is written as its BIPA grapheme: for example tʂ becomes ʈʂ,
+  and Chao tone letters become superscript digits (˥˩ becomes ⁵¹).
+  Strings without spaces are split into the longest sounds that BIPA
+  knows. A symbol that BIPA does not know is written as "?" and reported.
+drop: []
+default: grapheme
+separator: " "
+boundary: " + "
+tokenise: true
+unknown: "?"

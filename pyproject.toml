@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langstemma"
+version = "0.1.0"
+description = "Textual criticism for reused language datasets: witnesses, scribe models, critical apparatus and stemmata."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSES/*"]
+authors = [{ name = "<AUTHOR NAME>" }]
+keywords = ["textual criticism", "stemmatology", "wordlists", "CLDF", "data provenance"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Text Processing :: Linguistic",
+  "Intended Audience :: Science/Research",
+]
+# Core dependencies are added as the modules that use them arrive.
+# pyclts reads the CLTS catalogue (fetched as a reference by `langstemma fetch`);
+# segments applies orthography profiles.
+# openpyxl writes and reads the review workbook.
+dependencies = ["PyYAML>=6.0", "pyclts>=3.1", "segments>=2.2", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+# matplotlib draws the figure of `langstemma report`; without it the command writes tables only.
+figures = ["matplotlib>=3.8"]
+
+[project.scripts]
+langstemma = "langstemma.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+langstemma = ["scribes/presets/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

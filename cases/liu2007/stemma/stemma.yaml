@@ -1,0 +1,110 @@
+# Stemma of the liu2007 case (README, section 1.6; protocol step P9).
+# Nodes are the printed edition and the layers of the digital witnesses.
+# Each edge names the collation that measures it; `langstemma stemma`
+# adds the measures, writes stemma.json and draws stemma.dot / stemma.svg.
+#
+# evidence: declared (the witness says so), inferred (the readings show
+# it) or both. Drawn solid (both), dashed (declared) or dotted (inferred).
+# kind: comparison marks a comparison that is not a step of copying (drawn
+# grey and dashed, without an arrowhead). In labels, " | " starts a new line.
+#
+# Versions: B is used in two CLDF releases of lexibank/asjp, v19 (2020-05-23)
+# and v21.1 (2026-09-25); v21.1 carries ASJP database version 21 (2025).
+
+title: "Stemma of the Liu et al. (2007) tradition"
+
+nodes:
+  - {id: book, kind: edition, label: "Liu, Wang and Bai (2007)", detail: "printed book; in copyright", edition: liu2007-ed1}
+  - {id: "liusinitic:Form", kind: layer, group: liusinitic, label: "Value = Form", detail: "IPA as printed; tone values, sandhi, * for the underline of short tones"}
+  - {id: "liusinitic:Segments", kind: layer, group: liusinitic, label: "Segments", detail: "BIPA segments; citation tones only"}
+  - {id: "asjp-v19:lists", kind: layer, group: asjp, label: "lists.txt, v19 (2020)", detail: "40-item lists in ASJP code, made by QR"}
+  - {id: "asjp-lists:lists", kind: layer, group: asjp, label: "lists.txt, v21.1 (2026)", detail: "ASJP v21 data; some lists up to 100 items"}
+  - {id: "asjp:Form", kind: layer, group: asjp, label: "Value = Form", detail: "CLDF of lists.txt, v21.1"}
+  - {id: "asjp:Segments", kind: layer, group: asjp, label: "Segments", detail: "ASJP code re-expanded into BIPA"}
+
+groups:
+  - {id: liusinitic, siglum: A, label: "A: liusinitic (Lexibank) | first release 2021-07-24; pinned v1.4", colour: 1}
+  - {id: asjp, siglum: B, label: "B: ASJP Database (lexibank/asjp) | pinned CLDF releases v19 and v21.1", colour: 2}
+
+edges:
+  - from: book
+    to: "liusinitic:Form"
+    collation: archetype-liusinitic
+    agent: "liusinitic editors"
+    transformation: "digitisation"
+    evidence: both
+    declared: "dc:bibliographicCitation and sources.bib cite the book with all three authors"
+    note: "Checked at 80 loci (archetype/sample.csv): the Form departs from the book at 37 (collation archetype-liusinitic) and copies three apparent errors of the book."
+  - from: "liusinitic:Form"
+    to: "liusinitic:Segments"
+    collation: liusinitic-form-to-segments
+    agent: "liusinitic editors (raw/words.tsv, raw/prepare.py)"
+    transformation: "segmentation and | BIPA normalisation"
+    evidence: both
+    declared: "raw/words.tsv records the source/target changes; raw/prepare.py the conversion"
+  - from: book
+    to: "asjp-v19:lists"
+    collation: liusinitic-asjp-v19
+    measured_through: "liusinitic:Segments"
+    agent: "Qibin Ran (QR)"
+    transformation: "transcription | into ASJP code"
+    evidence: both
+    declared: "raw/sources.csv of v19 gives the book (year 2007, made by QR); its author and title are written as question marks"
+    note: "Measured on the v19 list file (360 loci), with liusinitic's Segments standing in for the book. The variants are coded in the comparison with v21.1 (the dashed line)."
+  - from: "liusinitic:Segments"
+    to: "asjp:Form"
+    kind: comparison
+    collation: liusinitic-asjp
+    measured_through: "liusinitic:Segments"
+    transformation: "compared with v21.1"
+    note: "The comparison that the apparatus codes: liusinitic's Segments, standing in for the book, against the CLDF Form of v21.1 (561 loci). Rows that the stand-in causes are left out of the variants and counted as stand_in_departures: rows where the check against the book shows that liusinitic, not ASJP, departs from it (departs: upstream), and rows where liusinitic's Segments lost by rule what ASJP keeps (type UL)."
+  - from: "asjp-v19:lists"
+    to: "asjp-lists:lists"
+    collation: asjp-v19-to-v21
+    agent: "ASJP editors"
+    transformation: "revision: lists extended, | some readings changed"
+    evidence: both
+    declared: "same lists, five renamed; same source"
+  - from: "asjp-lists:lists"
+    to: "asjp:Form"
+    collation: asjp-lists-to-form
+    agent: "lexibank/asjp"
+    transformation: "CLDF conversion"
+    evidence: both
+    declared: "lexibank/asjp builds the CLDF from raw/lists.txt"
+  - from: "asjp:Form"
+    to: "asjp:Segments"
+    collation: asjp-reexpansion
+    agent: "lexibank/asjp (etc/orthography.tsv)"
+    transformation: "re-expansion into BIPA"
+    evidence: both
+    declared: "etc/orthography.tsv"
+
+hypotheses:
+  - id: asjp-from-liusinitic
+    claim: "ASJP's lists were made from liusinitic rather than from the book."
+    status: rejected
+    evidence:
+      - {kind: chronology, text: "The nine lists are in ASJP v19 (lexibank tag dated 2020-05-23), citing the book and made by QR; liusinitic's first release (v1.0) is dated 2021-07-24. The editors' working data may be older than that release."}
+      - {kind: variants, text: "ASJP keeps what the editors' rules drop from liusinitic's Segments: the r of erhua, the vowel i of Suzhou iɪ, and the vowel of Wenzhou ji and jy (type UL). So ASJP does not descend from that layer.", types: [UL]}
+      - {kind: archetype, text: "At 37 of the 80 loci checked in the book (a purposive sample), liusinitic's Form departs from it. ASJP has 24 of these items. At each of them, on the feature where liusinitic departs, at least one ASJP version or synonym has the book's reading: Jixi SEE only in v19 (v21.1 drops the second syllable), Jixi SUN in one of its synonyms; at Jixi STAR and Loudi LOUSE ASJP departs from the book in another feature. liusinitic's Segments keep 23 of the 24 departures. Unless ASJP had another source or corrected these readings independently, such separative readings argue against copying from either layer.", types: [TY, CV]}
+  - id: liusinitic-from-asjp
+    claim: "liusinitic was made from ASJP."
+    status: rejected
+    evidence:
+      - {kind: irreversibility, text: "ASJP code drops tones and merges segments; liusinitic has the tone values and the contrasts that ASJP loses, so it cannot have been made from ASJP alone."}
+  - id: independent-from-book
+    claim: "Each digital witness was made from the printed book, not from the other published witness."
+    status: supported
+    evidence:
+      - {kind: declared, text: "Both cite the book; neither cites the other."}
+      - {kind: chronology, text: "ASJP v19 (2020) is older than liusinitic's first release (2021). liusinitic's raw/README.md records that its raw data were downloaded on 2021-07-24, from a digital version whose age it does not state, so the dates alone do not decide the question."}
+      - {kind: archetype, text: "Among the 80 checked loci, A and B share one departure from the book, a correction that any careful transcriber would make (Suzhou SEE: the book prints køʰ; A's Segments and ASJP v19 both put the aspiration on the consonant; type EM, polygenetic); ASJP v21.1 later drops the aspiration (ke). The nine control loci agree with the book in both witnesses; they speak for these nine readings only."}
+      - {kind: archetype, text: "At two readings of the book judged to be errors (Beijing BELLY and WHITE), liusinitic's Form follows the print and ASJP's reading is coded as an emendation (type EM): a judgement about the sound, since the page shows only what was printed.", types: [EM]}
+      - {kind: open, text: "Chronology, source statements and separative readings favour copying from the book over copying between the published witnesses. An earlier shared working copy, or a mixed source, is not excluded."}
+  - id: affixes-from-revision
+    claim: "The affix differences between liusinitic and ASJP arose in ASJP's revision after v19, not in the first transcription."
+    status: supported
+    evidence:
+      - {kind: variants, text: "All five MO variants on items that v19 has (Beijing TONGUE, EAR, LOUSE; Jixi BONE, SEE) read like liusinitic in v19 and changed later (variant-origins.csv). The book agrees with liusinitic at all five.", types: [MO]}
+      - {kind: variants, text: "The Beijing writing of ɑ as a and the Loudi dz are also revisions: v19 follows the published table there (asjp-v19-to-v21)."}

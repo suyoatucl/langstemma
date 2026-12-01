@@ -1,0 +1,43 @@
+digraph stemma {
+  graph [rankdir=TB, bgcolor="#fcfcfb", fontname="DejaVu Sans", fontsize=12, fontcolor="#0b0b0b", nodesep=0.45, ranksep=0.55, pad=0.25, labelloc=t, label=<<b>Stemma of the Liu et al. (2007) tradition</b>>];
+  node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#52514e", penwidth=1.4, fontname="DejaVu Sans", fontsize=11, fontcolor="#0b0b0b", margin="0.12,0.06"];
+  edge [color="#52514e", fontname="DejaVu Sans", fontsize=9, fontcolor="#52514e", arrowsize=0.7, penwidth=1.3];
+    "book" [label=<<b>Liu, Wang and Bai (2007)</b><br/><font point-size="9" color="#52514e">printed book; in copyright</font>>, tooltip="printed book; in copyright", peripheries=2, style="filled"];
+  subgraph "cluster_liusinitic" {
+    label=<A: liusinitic (Lexibank)<br align="left"/>first release 2021-07-24; pinned v1.4<br align="left"/>>; fontsize=10; fontcolor="#0b0b0b"; style="rounded"; color="#2a78d6"; penwidth=1.6; labeljust=l; labelloc=b; margin=14;
+    "liusinitic:Form" [label=<<b>Value = Form</b><br/><font point-size="9" color="#52514e">IPA as printed; tone values, sandhi, * for the underline of short tones</font>>, tooltip="IPA as printed; tone values, sandhi, * for the underline of short tones", color="#2a78d6"];
+    "liusinitic:Segments" [label=<<b>Segments</b><br/><font point-size="9" color="#52514e">BIPA segments; citation tones only</font>>, tooltip="BIPA segments; citation tones only", color="#2a78d6"];
+  }
+  subgraph "cluster_asjp" {
+    label=<B: ASJP Database (lexibank/asjp)<br align="left"/>pinned CLDF releases v19 and v21.1<br align="left"/>>; fontsize=10; fontcolor="#0b0b0b"; style="rounded"; color="#eb6834"; penwidth=1.6; labeljust=l; labelloc=b; margin=14;
+    "asjp-v19:lists" [label=<<b>lists.txt, v19 (2020)</b><br/><font point-size="9" color="#52514e">40-item lists in ASJP code, made by QR</font>>, tooltip="40-item lists in ASJP code, made by QR", color="#eb6834"];
+    "asjp-lists:lists" [label=<<b>lists.txt, v21.1 (2026)</b><br/><font point-size="9" color="#52514e">ASJP v21 data; some lists up to 100 items</font>>, tooltip="ASJP v21 data; some lists up to 100 items", color="#eb6834"];
+    "asjp:Form" [label=<<b>Value = Form</b><br/><font point-size="9" color="#52514e">CLDF of lists.txt, v21.1</font>>, tooltip="CLDF of lists.txt, v21.1", color="#eb6834"];
+    "asjp:Segments" [label=<<b>Segments</b><br/><font point-size="9" color="#52514e">ASJP code re-expanded into BIPA</font>>, tooltip="ASJP code re-expanded into BIPA", color="#eb6834"];
+  }
+  "book" -> "liusinitic:Form" [style=solid, label=<digitisation<br/>explained 43 of 80>, tooltip="liusinitic editors; dc:bibliographicCitation and sources.bib cite the book with all three authors; Checked at 80 loci (archetype/sample.csv): the Form departs from the book at 37 (collation archetype-liusinitic) and copies three apparent errors of the book."];
+  "liusinitic:Form" -> "liusinitic:Segments" [style=solid, label=<segmentation and<br/>BIPA normalisation<br/>explained 1,797 of 1,818<br/>irreversible:<br/>sandhi, merged segments>, tooltip="liusinitic editors (raw/words.tsv, raw/prepare.py); raw/words.tsv records the source/target changes; raw/prepare.py the conversion", penwidth=2.6];
+  "book" -> "asjp-v19:lists" [style=solid, label=<transcription<br/>into ASJP code<br/>explained 320 of 360<br/>irreversible:<br/>tone, merged segments>, tooltip="Qibin Ran (QR); raw/sources.csv of v19 gives the book (year 2007, made by QR); its author and title are written as question marks; Measured on the v19 list file (360 loci), with liusinitic's Segments standing in for the book. The variants are coded in the comparison with v21.1 (the dashed line).", penwidth=2.6];
+  "liusinitic:Segments" -> "asjp:Form" [style=dashed, color="#9a9893", fontcolor="#9a9893", arrowhead=none, constraint=false, label=<compared with v21.1<br/>explained 493 of 561<br/>irreversible:<br/>tone, merged segments>];
+  "asjp-v19:lists" -> "asjp-lists:lists" [style=solid, label=<revision: lists extended,<br/>some readings changed<br/>explained 342 of 359>, tooltip="ASJP editors; same lists, five renamed; same source"];
+  "asjp-lists:lists" -> "asjp:Form" [style=solid, label=<CLDF conversion<br/>explained 561 of 561>, tooltip="lexibank/asjp; lexibank/asjp builds the CLDF from raw/lists.txt"];
+  "asjp:Form" -> "asjp:Segments" [style=solid, label=<re-expansion into BIPA<br/>explained 561 of 561<br/>pseudo-precision 53%>, tooltip="lexibank/asjp (etc/orthography.tsv); etc/orthography.tsv"];
+  subgraph cluster_key {
+    label=<Key>; fontsize=9; fontcolor="#52514e"; style="rounded"; color="#dcdbd5"; margin=10;
+    node [shape=point, width=0.04, color="#52514e"];
+    {rank=same; k0a; k0b;}
+    k0a -> k0b [style=solid, penwidth=1.3, label=<declared and inferred>, minlen=3];
+    {rank=same; k1a; k1b;}
+    k1a -> k1b [style=dashed, penwidth=1.3, label=<declared only>, minlen=3];
+    k0a -> k1a [style=invis];
+    {rank=same; k2a; k2b;}
+    k2a -> k2b [style=dotted, penwidth=1.3, label=<inferred only>, minlen=3];
+    k1a -> k2a [style=invis];
+    {rank=same; k3a; k3b;}
+    k3a -> k3b [style=solid, penwidth=2.6, label=<information lost>, minlen=3];
+    k2a -> k3a [style=invis];
+    {rank=same; k4a; k4b;}
+    k4a -> k4b [style=dashed, penwidth=1.3, label=<compared, not copied>, minlen=3, color="#9a9893", arrowhead=none];
+    k3a -> k4a [style=invis];
+  }
+}

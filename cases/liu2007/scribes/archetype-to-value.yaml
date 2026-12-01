@@ -1,0 +1,17 @@
+# Text scribe for the step from the printed book to liusinitic's Value.
+# The book underlines two-digit tone values of short tones (front matter:
+# 五度调值下的短横表示时长短). The archetype sample writes the underline
+# as "_" after the digits; liusinitic writes it "*" (and "_" in SAMPA).
+# Any other difference is a variant of the digitisation.
+
+kind: text
+id: archetype-to-liusinitic-value
+version: "0.1.0"
+title: "Printed book to liusinitic Value"
+basis: "Checked by the author against the printed book: its notes on notation say that a short bar under a tone value marks a short tone."
+rules:
+  - id: underline
+    regex: "(?<=[⁰¹²³⁴⁵])_"
+    out: "*"
+    type: NT
+    note: "The underline under a tone value is written * in liusinitic."

@@ -1,0 +1,364 @@
+# Witness manifest for langstemma.
+#
+# This file declares what the project studies: works (the sources that are
+# copied) with their editions, witnesses (digital copies of those works),
+# and reference catalogues used by the pipeline. It is edited by hand.
+# `langstemma pin` resolves every `ref` to an exact revision and writes
+# file checksums to witnesses/manifest.lock.yaml. `langstemma fetch`
+# downloads exactly those files into cache/, which is not committed.
+#
+# Third-party data stay under their own licences and are not stored in
+# this repository. Printed sources are never scanned or uploaded here;
+# the apparatus records page references only.
+
+schema: langstemma-manifest/0.1
+
+works:
+  - id: liu2007
+    title: "现代汉语方言核心词·特征词集 [Collection of basic vocabulary words and characteristic dialect words in modern Chinese dialects]"
+    creators: ["Liu Lili 刘俐李", "Wang Hongzhong 王洪钟", "Bai Ying 柏莹"]
+    notes: "English title as given in lexibank/liusinitic."
+    editions:
+      - id: liu2007-ed1
+        year: "2007"
+        place: "Nanjing 南京"
+        publisher: "Fenghuang 凤凰出版社"
+        access: restricted
+        notes: "In copyright. Checked by the author against a private copy; page references only."
+
+  - id: koelle1854
+    title: "Polyglotta Africana; or a comparative vocabulary of nearly three hundred words and phrases, in more than one hundred distinct African languages"
+    creators: ["Koelle, Sigismund Wilhelm"]
+    notes: >-
+      Koelle recorded his informants in Freetown around 1850; most were
+      liberated Africans (Hair 1965, Journal of African History 6(2): 193-203).
+      Case reports state this context and do not reproduce informants'
+      personal details.
+    editions:
+      - id: koelle1854-ed1
+        year: "1854"
+        place: "London"
+        publisher: "Church Missionary House"
+        access: public-domain
+      - id: koelle1854-repr1963
+        year: "1963"
+        access: public-domain
+        notes: "Reprint cited by 193 ASJP lists as '1963 [1854]'. Publisher and any added matter to be verified; the reprinted vocabulary is out of copyright."
+
+  - id: hoferlink1980
+    title: "Wobe"
+    creators: ["Hofer, Verena", "Link, Christa"]
+    container: "Kropp Dakubu, M. E. (ed.), West African language data sheets, vol. 2. Leiden: West African Linguistic Society and African Studies Centre."
+    notes: "Source of the ASJP list WOBE, as cited in lexibank/asjp sources.bib (entry 11334)."
+    editions:
+      - id: hoferlink1980-ed1
+        year: "1980"
+        place: "Leiden"
+        publisher: "West African Linguistic Society and African Studies Centre"
+        access: restricted
+
+  - id: beida1964
+    title: "汉语方言词汇 [Chinese dialect vocabularies]"
+    creators: ["Beijing Daxue Zhongguo Yuyan Wenxue Xi Yuyanxue Jiaoyanshi 北京大学中国语言文学系语言学教研室"]
+    notes: "Optional case for v0.1. Both digital witnesses (lexibank/beidasinitic and two ASJP lists) cite the 1964 edition; checks use 1964 and consult 1995 only when needed."
+    editions:
+      - id: beida1964-ed1
+        year: "1964"
+        place: "Beijing 北京"
+        publisher: "Wenzi Gaige 文字改革出版社"
+        access: restricted
+      - id: beida1964-ed2
+        year: "1995"
+        place: "Beijing 北京"
+        publisher: "Yuwen 语文出版社"
+        access: restricted
+        notes: "Second edition; publisher to be verified against the copy."
+
+  # Works behind the witnesses of the source census (census/asjp-v21).
+
+  - id: dellert2020
+    title: "NorthEuraLex"
+    creators: ["Dellert, Johannes", "Daneyko, Thora", "Münch, Alla", "et al."]
+    notes: "A lexical database of northern Eurasia. Cited as Dellert et al. (2020), Language Resources and Evaluation."
+    editions:
+      - id: northeuralex-0.9
+        year: "2020"
+        access: open
+
+  - id: keycomrie2015
+    title: "The Intercontinental Dictionary Series"
+    creators: ["Key, Mary Ritchie (ed.)", "Comrie, Bernard (ed.)"]
+    editions:
+      - id: ids-2015
+        year: "2015"
+        access: open
+        notes: "The online edition that the ASJP entries cite."
+      - id: ids-2023
+        year: "2023"
+        access: open
+        notes: "The edition that lexibank/ids v4.4 cites."
+
+  - id: greenhill2008
+    title: "The Austronesian Basic Vocabulary Database"
+    creators: ["Greenhill, Simon J.", "Blust, Robert", "Gray, Russell D."]
+    notes: "An online database, updated continuously; the ASJP entries give access dates in September 2022."
+    editions:
+      - id: abvd-online
+        year: "2008"
+        access: open
+
+  - id: haspelmathtadmor2009
+    title: "World Loanword Database"
+    creators: ["Haspelmath, Martin (ed.)", "Tadmor, Uri (ed.)"]
+    editions:
+      - id: wold-2009
+        year: "2009"
+        access: open
+
+  - id: grierson-lsi
+    title: "Linguistic Survey of India"
+    creators: ["Grierson, George Abraham"]
+    notes: "Eleven volumes in nineteen parts. The ASJP lists cite specimen volumes; lexibank/lsi digitises the Comparative Vocabulary."
+    editions:
+      - id: grierson-lsi-specimens
+        year: "1903 to 1922"
+        place: "Calcutta"
+        publisher: "Office of the Superintendent of Government Printing"
+        access: unknown
+        notes: "Specimen volumes II to XI."
+      - id: grierson-lsi-1-2
+        year: "1928"
+        place: "Calcutta"
+        publisher: "Government of India Central Publication Branch"
+        access: unknown
+        notes: "Volume I, part II: Comparative Vocabulary."
+
+witnesses:
+  - id: liusinitic
+    title: "CLDF dataset derived from Liú et al.'s \"Collection of Basic Words in Chinese Dialects\" from 2007"
+    works: [liu2007]
+    format: cldf
+    source: {kind: github, repo: lexibank/liusinitic, ref: v1.4}
+    licence: CC-BY-4.0
+    attribution: "Líu, L.; Wáng, H.; Bǎi, Y. (2007): Xiàndài Hànyǔ fāngyán héxīncí, tèzhēng cíjí 现代汉语方言核心词·特征词集 [Collection of basic vocabulary words and characteristic dialect words in modern Chinese dialects]. Nánjīng: Fènghuáng."
+    doi: 10.5281/zenodo.13254682  # v1.4, issued 2024-08-07 (DataCite); all versions: 10.5281/zenodo.5131412
+    layers: [raw, Value, Form, Segments]
+    notes: "v1.3 and v1.4 have identical cldf/forms.csv. The CLDF metadata records the build as v1.3-3-g5729ca7."
+    files:
+      - cldf/cldf-metadata.json
+      - cldf/forms.csv
+      - cldf/languages.csv
+      - cldf/parameters.csv
+      - cldf/cognates.csv
+      - cldf/sources.bib
+      - cldf/README.md
+      - cldf/.transcription-report.json
+      - raw/README.md
+      - raw/liusinitic.tsv
+      - raw/words.tsv
+      - raw/words-new.tsv
+      - raw/prepare.py
+      - raw/sources.bib
+      - etc/languages.tsv
+      - README.md
+      - TRANSCRIPTION.md
+      - FORMS.md
+      - CONTRIBUTORS.md
+      - metadata.json
+      - .zenodo.json
+      - LICENSE
+
+  - id: asjp
+    title: "CLDF dataset derived from Wichmann et al.'s \"ASJP Database\" v21 from 2025"
+    works: [liu2007, koelle1854, hoferlink1980, beida1964]
+    format: cldf
+    source: {kind: github, repo: lexibank/asjp, ref: v21.1}
+    licence: CC-BY-4.0
+    attribution: "Wichmann, Søren, Eric W. Holman, Cecil H. Brown, Matthew S. Dryer, and Qibin Ran (eds.). 2025. The ASJP Database (version 21)."
+    doi: 10.5281/zenodo.22957986  # v21.1, issued 2026-09-25 (DataCite); v21 (2025-08-04) is 10.5281/zenodo.16736409, with identical forms
+    layers: [lists.txt, Value, Form, Segments]
+    notes: >-
+      The ASJP website points to this CLDF release as ASJP v21. raw/lists.txt
+      holds the lists in ASJP's own format; etc/orthography.tsv is the profile
+      that re-expands ASJPcode into BIPA for the Segments column. v21 and
+      v21.1 have identical cldf/forms.csv; v21.1 adds media.csv and table
+      descriptions. The pilot of 3 November used these files.
+    files:
+      - cldf/cldf-metadata.json
+      - cldf/forms.csv
+      - cldf/languages.csv
+      - cldf/parameters.csv
+      - cldf/media.csv
+      - cldf/sources.bib
+      - cldf/README.md
+      - cldf/media/Guidelines.pdf
+      - raw/README.md
+      - raw/lists.txt
+      - raw/sources.csv
+      - raw/transcribers.csv
+      - etc/orthography.tsv
+      - README.md
+      - TRANSCRIPTION.md
+      - NOTES.md
+      - FORMS.md
+      - CONTRIBUTORS.md
+      - metadata.json
+      - .zenodo.json
+      - LICENSE
+
+  - id: polyglottaafricana
+    title: "CLDF dataset derived from Koelle's \"Polyglotta Africana\" from 1854"
+    works: [koelle1854]
+    format: cldf
+    source: {kind: github, repo: lexibank/polyglottaafricana, ref: v2.2}
+    licence: CC-BY-4.0
+    attribution: "Koelle, Sigismund W. (1854). Polyglotta Africana or Comparative Vocabulary of Nearly Three Hundred Words and Phrases in more than One Hundred Distinct African Languages. London: Church Missionary House."
+    doi: null  # Zenodo DOI of v2.2 to be verified (v2.1: Zenodo record 13221020)
+    layers: [raw, Value, Form, Segments]
+    notes: "Retro-standardised edition described in Forkel, List, Rzymski and Segerer (2024). raw/polyglottaafricana_scans.json may link entries to page scans."
+    files:
+      - cldf/cldf-metadata.json
+      - cldf/forms.csv
+      - cldf/languages.csv
+      - cldf/parameters.csv
+      - cldf/media.csv
+      - cldf/sources.bib
+      - cldf/README.md
+      - cldf/.transcription-report.json
+      - raw/README.md
+      - raw/polyglottaafricana_scans.json
+      - raw/koelle_variety_notes.txt
+      - raw/sources.bib
+      - etc/README.md
+      - etc/orthography.tsv
+      - etc/languages.csv
+      - etc/lexemes.csv
+      - README.md
+      - TRANSCRIPTION.md
+      - NOTES.md
+      - FORMS.md
+      - CHANGELOG.md
+      - CONTRIBUTORS.md
+      - metadata.json
+      - .zenodo.json
+      - LICENSE
+
+  - id: hf-wobe-asjp
+    title: "ASJP Wobé Wordlist (Hugging Face dataset)"
+    works: [hoferlink1980]
+    format: jsonl
+    source: {kind: huggingface-dataset, repo: TheReinventGuy/wobe-asjp-wordlist, ref: main}
+    licence: CC-BY-4.0
+    attribution: "As stated on the dataset card: ASJP Database, source publication Hofer and Link (1980)."
+    layers: [data]
+    notes: "Downstream reuse of the ASJP list WOBE as a seed lexicon for machine translation. Cited by dataset ID only."
+    files:
+      - README.md
+      - data.jsonl
+
+  - id: asjp-v19
+    title: "CLDF dataset derived from Wichmann et al.'s \"ASJP Database\" v19 (lexibank/asjp, tag v19)"
+    works: [liu2007, koelle1854, hoferlink1980, beida1964]
+    format: cldf
+    source: {kind: github, repo: lexibank/asjp, ref: v19}
+    licence: CC-BY-4.0
+    doi: 10.5281/zenodo.3840975  # v19, issued 2020-05-23 (DataCite)
+    layers: [lists.txt]
+    notes: >-
+      An earlier state of the ASJP witness, used as evidence of chronology in
+      the liu2007 stemma. The tag is dated 2020-05-23. The nine lists from
+      Liu (2007) are there with 40 items each, five under earlier names
+      (MANDARIN_HARBIN, MANDARIN_GUILIN, HUI_JIXI, XIANG_LOUDI,
+      HAKKA_MEIXIAN), marked as made by QR. In raw/sources.csv the author and
+      title of the book are written with one "?" per Chinese character.
+    files:
+      - raw/lists.txt
+      - raw/sources.csv
+
+  # Witnesses read by the source census (census/asjp-v21). Only the files
+  # that the census needs are listed: language tables for the overlap by
+  # Glottocode, and the forms of NorthEuraLex for a check of agreement.
+
+  - id: northeuralex
+    title: "CLDF dataset derived from Dellert et al.'s \"NorthEuraLex (Version 0.9)\" from 2020"
+    works: [dellert2020]
+    format: cldf
+    source: {kind: github, repo: lexibank/northeuralex, ref: v4.1}
+    licence: CC-BY-4.0
+    layers: [Value, Form, Segments]
+    notes: "Census group R1: 105 ASJP v21 lists cite northeuralex.org."
+    files:
+      - README.md
+      - cldf/cldf-metadata.json
+      - cldf/languages.csv
+      - cldf/parameters.csv
+      - cldf/forms.csv
+
+  - id: ids
+    title: "CLDF dataset derived from Key and Comrie's \"Intercontinental Dictionary Series\" from 2023"
+    works: [keycomrie2015]
+    format: cldf
+    source: {kind: github, repo: lexibank/ids, ref: v4.4}
+    licence: CC-BY-4.0
+    notes: "Census group R1: 97 ASJP v21 lists cite IDS (Key and Comrie, eds.)."
+    files:
+      - README.md
+      - cldf/cldf-metadata.json
+      - cldf/languages.csv
+
+  - id: abvd
+    title: "CLDF dataset derived from Greenhill et al.'s \"Austronesian Basic Vocabulary Database\" from 2026"
+    works: [greenhill2008]
+    format: cldf
+    source: {kind: github, repo: lexibank/abvd, ref: v0.3}
+    licence: CC-BY-4.0
+    notes: "Census group R1: 77 ASJP v21 lists cite an ABVD language page."
+    files:
+      - README.md
+      - cldf/cldf-metadata.json
+      - cldf/languages.csv
+
+  - id: wold
+    title: "CLDF dataset derived from Haspelmath and Tadmor's \"World Loanword Database\" from 2009"
+    works: [haspelmathtadmor2009]
+    format: cldf
+    source: {kind: github, repo: lexibank/wold, ref: v4.2}
+    licence: CC-BY-4.0
+    notes: "Census group R1: 19 ASJP v21 lists cite WOLD."
+    files:
+      - README.md
+      - cldf/cldf-metadata.json
+      - cldf/languages.csv
+      - cldf/contributions.csv
+
+  - id: beidasinitic
+    title: "CLDF dataset derived from Beijing University's \"Chinese Dialect Vocabularies\" from 1964"
+    works: [beida1964]
+    format: cldf
+    source: {kind: github, repo: lexibank/beidasinitic, ref: v5.1}
+    licence: CC-BY-4.0
+    notes: "Census group R2: 2 ASJP v21 lists cite the 1964 book."
+    files:
+      - README.md
+      - cldf/cldf-metadata.json
+      - cldf/languages.csv
+
+  - id: lsi
+    title: "CLDF dataset derived from Grierson's \"Linguistic Survey of India\" from 1928"
+    works: [grierson-lsi]
+    format: cldf
+    source: {kind: github, repo: lexibank/lsi, ref: v1.1}
+    licence: CC-BY-4.0
+    notes: "Digitises LSI volume 1 part 2 (Comparative Vocabulary, 1928). The 29 ASJP v21 lists that cite Grierson cite the specimen volumes (1903 to 1922), so they share the survey but not the volume."
+    files:
+      - README.md
+      - cldf/cldf-metadata.json
+      - cldf/languages.csv
+      - cldf/sources.bib
+
+references:
+  - id: clts
+    title: "CLTS: Cross-Linguistic Transcription Systems"
+    source: {kind: git, repo: cldf-clts/clts, ref: v2.3.0}
+    licence: CC-BY-4.0
+    purpose: "BIPA parsing, features and sound classes. v2.3.0 is the version recorded by all Lexibank witnesses above."

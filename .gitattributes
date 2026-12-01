@@ -1,0 +1,11 @@
+# Keep line endings stable across platforms. CSV and TSV files from the
+# pilot were written with CRLF on Windows; the repository stores LF.
+*.csv  text eol=lf
+*.tsv  text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.cff  text eol=lf
+*.json text eol=lf
+*.pdf  binary

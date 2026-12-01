@@ -1,0 +1,40 @@
+id,doculect,concept,gloss,type,departs,upstream,downstream,earlier,origin
+liu2007:liusinitic-asjp:beijing:163,beijing,163,black,NT,,x ei ⁵⁵,x3i,,not in the earlier version
+liu2007:liusinitic-asjp:beijing:1205,beijing,1205,*tongue,MO,downstream,ʂ ɤ ³⁵,So th3u,So,changed after the earlier version
+liu2007:liusinitic-asjp:beijing:1228,beijing,1228,earth,MO,downstream,tʰ u ²¹³ + t i ⁵¹,thu,,not in the earlier version
+liu2007:liusinitic-asjp:beijing:1235,beijing,1235,who,NT,,ʂ əi ³⁵,Sei,,not in the earlier version
+liu2007:liusinitic-asjp:beijing:1247,beijing,1247,*ear,MO,downstream,ə ²¹⁴,er tuo,er,changed after the earlier version
+liu2007:liusinitic-asjp:beijing:1251,beijing,1251,belly,EM,downstream,t u ⁵¹ + tsʰ ɿ ⁰,tu ci,,not in the earlier version
+liu2007:liusinitic-asjp:beijing:1313,beijing,1313,moon,CV,,ɥ ɛ ⁵¹ + l j ɑ ŋ ⁰,ie liaN,,not in the earlier version
+liu2007:liusinitic-asjp:beijing:1335,beijing,1335,white,EM,downstream,p ɛ ³⁵,pai,,not in the earlier version
+liu2007:liusinitic-asjp:beijing:1392,beijing,1392,*louse,MO,downstream,ʂ ʅ ⁵⁵,Si ci,Si,changed after the earlier version
+liu2007:liusinitic-asjp:beijing:1439,beijing,1439,swim,LX,downstream,j ou ³⁵ + ʂ w ei ²¹³,i3u i3N,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:72,jixi,72,claw,LX,downstream,ts ɤ ²¹³ + ts ɿ ⁰,Cio7 co,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:78,jixi,78,that,MO,downstream,n a ³¹,no k3,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:98,jixi,98,all,MP,downstream,tɕʰ ɥ ẽ ⁴⁴ + pʰ u ³¹,t3,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:671,jixi,671,sand,MO,downstream,s o ⁵⁵ + ts ɿ ⁰,so,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:962,jixi,962,woman,LX,downstream,ɲ y ²¹³ + n ɤ ⁰,5i io*,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1040,jixi,1040,hair,TY,downstream,tʰ i ⁴⁴ + m ɤ ⁴⁴ / tʰ i ⁴⁴ + f a ʔ ³²,thi f,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1203,jixi,1203,long,TY,downstream,tɕʰ j õ ⁴⁴,Cio*,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1214,jixi,1214,this,MO,downstream,n n̩ ²¹³,n k3,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1236,jixi,1236,what,LX,downstream,ɕ j e ʔ ³² + m ɤ ²¹³,mo7 no,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1251,jixi,1251,belly,LX,downstream,tʰ u ²¹³ + ts ɿ ⁰,vi,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1256,jixi,1256,head,MP,downstream,tʰ i ⁴⁴,thi fo7 / thi mo,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1287,jixi,1287,cold,NT,,n ẽ ²¹³,ne*i,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1335,jixi,1335,white,TY,downstream,pʰ a ʔ ³²,pho7,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1343,jixi,1343,*sun,SL,both,tʰ ɔ ³⁵ + j ɔ ⁴⁴,5ie7 thi / 5ie7 thi khuo* / tho io*,tho io* / 5ie7 thi,already in the earlier version
+liu2007:liusinitic-asjp:jixi:1394,jixi,1394,*bone,MO,downstream,k w ɤ ʔ ³²,kuo7 thi,kuo7,changed after the earlier version
+liu2007:liusinitic-asjp:jixi:1395,jixi,1395,round,NT,,ɥ ẽ ⁴⁴,ie*i,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1403,jixi,1403,bite,MP,downstream,ŋ ɤ ²¹³,Chie7,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1409,jixi,1409,*see,MO,downstream,kʰ ɔ ³⁵ + tɕ j e ³⁵,kho,kho Cie*,changed after the earlier version
+liu2007:liusinitic-asjp:jixi:1416,jixi,1416,sit,LX,downstream,kʰ w i ²¹³,ch3,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:1429,jixi,1429,*full,NT,,m ɑ̃ ²¹³,ma*,ma*,already in the earlier version
+liu2007:liusinitic-asjp:jixi:1430,jixi,1430,*star,NT,both,ɕ j ɑ̃ ⁵⁵ + ɕ j ɑ ⁵⁵,Sia* Sia* / the*i Sia*,Sia* Sia* / thei Sia*,already in the earlier version
+liu2007:liusinitic-asjp:jixi:1585,jixi,1585,sleep,MO,downstream,kʰ w ɑ̃ ³⁵,khuo* ko,,not in the earlier version
+liu2007:liusinitic-asjp:jixi:3626,jixi,3626,know,TY,downstream,ɕ j e ²¹³ + t j e ⁴⁴,Sie tie7,,not in the earlier version
+liu2007:liusinitic-asjp:loudi:1392,loudi,1392,*louse,TY,both,ɕ e ¹³ + b u ¹³ + s ɿ ⁰,se bu / se bu ci,se bu / se bu ci,already in the earlier version
+liu2007:liusinitic-asjp:meixian:227,meixian,227,*fish,IN,,n n̩ ¹¹,n,n,already in the earlier version
+liu2007:liusinitic-asjp:suzhou:670,suzhou,670,root,TY,downstream,k ə n ⁴⁴,k3N,,not in the earlier version
+liu2007:liusinitic-asjp:suzhou:1286,suzhou,1286,hot,NT,downstream,ɲ j ɛ ʔ ²³,5i37,,not in the earlier version
+liu2007:liusinitic-asjp:suzhou:1409,suzhou,1409,*see,TY,both,kʰ ø ⁵² + tɕ j ɪ ⁴¹²,ke Cii,khe Cii,changed after the earlier version
+liu2007:liusinitic-asjp:wenzhou:1395,wenzhou,1395,round,MP,downstream,j y ³⁴¹,yi bu,,not in the earlier version

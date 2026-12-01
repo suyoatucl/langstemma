@@ -1,0 +1,100 @@
+# Census of reused sources in the ASJP Database v21 (method in README.md in this folder).
+# Run with: langstemma census census/asjp-v21
+#
+# Unit: the 11,540 lists of the CLDF release (lexibank/asjp v21.1). Each
+# list is linked to its bibliography entries through the Source column of
+# cldf/forms.csv. raw/sources.csv gives the same matches for these lists;
+# it also names 363 lists from the CLDF edition of the Linguistic Survey of
+# India that are not in the release, so it is not used here.
+
+schema: langstemma-census/0.1
+id: asjp-v21
+title: "Lists of the ASJP Database v21 that come from other public datasets"
+
+source:
+  witness: asjp
+  bibliography: cldf/sources.bib
+  forms: cldf/forms.csv
+  languages: cldf/languages.csv
+
+# match:  pattern searched in author, title and year of each entry
+# marker: the form that a citation of the group normally has; every
+#         matched entry without it was read one by one
+# pointer: an identifier of the other witness in the entry, and how to
+#         find the language it names
+groups:
+  - id: northeuralex
+    label: NorthEuraLex
+    relation: R1
+    match: "NorthEuraLex|Dellert"
+    marker: "northeuralex\\.org/languages/"
+    witness: northeuralex
+    pointer: {regex: "northeuralex\\.org/languages/(\\w+)"}
+    note: "Entries list NorthEuraLex's own sources, then the NorthEuraLex page of the language."
+
+  - id: ids
+    label: Intercontinental Dictionary Series
+    relation: R1
+    match: "Intercontinental Dictionary|Key,? Mary Ritchie (and|&) Comrie"
+    marker: "In: ?Key,? Mary Ritchie (and|&) (Comrie, Bernard|Bernard Comrie) \\(eds\\.\\)[,;]? The Intercontinental Dictionary Series"
+    witness: ids
+    pointer: {regex: "ids\\.clld\\.org/contributions/(\\d+)"}
+
+  - id: abvd
+    label: Austronesian Basic Vocabulary Database
+    relation: R1
+    match: "Austronesian Basic Vocabulary|\\bABVD\\b"
+    marker: "language\\.php\\?id=\\d+"
+    witness: abvd
+    pointer: {regex: "language\\.php\\?id=(\\d+)"}
+    note: "Entries list the original source, then the ABVD page of the language."
+
+  - id: wold
+    label: World Loanword Database
+    relation: R1
+    match: "World Loanword|\\bWOLD\\b"
+    marker: "World Loanword Database|wold\\.clld\\.org"
+    witness: wold
+    pointer: {regex: "wold\\.clld\\.org/vocabulary/(\\d+)", table: contributions, language: Language_ID}
+
+  - id: wiktionary
+    label: Wiktionary
+    relation: R1
+    match: "Wiktionary"
+    marker: "Wiktionary"
+    note: "Wiktionary pages have a revision history but no versioned release; there is no other witness to pin."
+
+  - id: koelle
+    label: "Koelle (1854), Polyglotta Africana"
+    relation: R2
+    match: "Koelle|Polyglotta"
+    marker: "Polyglotta"
+    witness: polyglottaafricana
+
+  - id: liu2007
+    label: "Liu et al. (2007)"
+    relation: R2
+    match: "刘俐李|核心词"
+    marker: "现代汉语方言核心词"
+    witness: liusinitic
+
+  - id: beida1964
+    label: "Beijing University (1964)"
+    relation: R2
+    match: "汉语方言词汇|北京大学中国语言文学系"
+    marker: "汉语方言词汇"
+    witness: beidasinitic
+
+  - id: grierson
+    label: "Grierson, Linguistic Survey of India"
+    relation: R2x
+    match: "Grierson|Linguistic Survey of India"
+    marker: "Grierson, George A"
+    witness: lsi
+    note: "The lists cite the specimen volumes (1903 to 1922); lexibank/lsi digitises volume 1 part 2, the Comparative Vocabulary of 1928."
+
+  - id: walds
+    label: West African Language Data Sheets
+    relation: R3
+    match: "West African Language Data Sheets"
+    marker: "West African Language Data Sheets"

@@ -1,0 +1,30 @@
+# The last step of the census: a spot check of agreement at the level of forms.
+# Six ASJP v21 lists that cite NorthEuraLex, one from each of six
+# families, against the NorthEuraLex forms they were taken from. The
+# scribe model is the forward ASJP preset alone; the transcriber's own
+# habits (Søren Wichmann for all NorthEuraLex lists) are not modelled.
+# Run with: langstemma check census/asjp-v21/spotcheck --details 6
+
+schema: langstemma-case/0.1
+id: census-asjp-v21-spotcheck
+title: "Spot check: ASJP v21 lists taken from NorthEuraLex"
+
+sources:
+  northeuralex: {adapter: cldf, path: cldf/cldf-metadata.json}
+  asjp: {adapter: cldf, path: cldf/cldf-metadata.json}
+
+doculects:
+  - {id: finnish, name: Finnish, northeuralex: fin, asjp: FINNISH_2}
+  - {id: georgian, name: Georgian, northeuralex: kat, asjp: GEORGIAN_2}
+  - {id: basque, name: Basque, northeuralex: eus, asjp: BASQUE_2}
+  - {id: ket, name: Ket, northeuralex: ket, asjp: KET_2}
+  - {id: chechen, name: Chechen, northeuralex: che, asjp: CHECHEN_2}
+  - {id: japanese, name: Japanese, northeuralex: jpn, asjp: JAPANESE_3}
+
+collations:
+  - id: northeuralex-asjp
+    upstream: {source: northeuralex, layer: Segments}
+    downstream: {source: asjp, layer: Form}
+    scribe: {preset: asjpcode-forward}
+    apparatus: false
+    note: "How much of each ASJP list the published ASJP conventions alone reproduce from NorthEuraLex."

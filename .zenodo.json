@@ -1,0 +1,52 @@
+{
+  "upload_type": "software",
+  "title": "langstemma: textual criticism for reused language datasets",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Quan, Siyang",
+      "affiliation": "King's College London; National University of Singapore",
+      "orcid": "0000-0003-1018-423X"
+    }
+  ],
+  "description": "<p>langstemma is a method and a Python toolkit for tracing how wordlists of low-resource languages change when they are copied from one dataset to another. The method treats the copies of a language dataset as a textual tradition: each copy is a witness, each difference between copies is a variant, and the relations between copies form a stemma. The toolkit carries out the steps that follow fixed rules, such as downloading data at fixed versions, comparing readings, pre-coding variants and computing measures of loss and visibility. For the steps that need human judgement, it writes spreadsheets for a person to fill in and reads the answers back.</p><p>This release contains the toolkit, the protocol, the typology of variants and two case studies. The first is Liu, Wang and Bai (2007), a printed collection of Chinese dialect vocabulary, with its digital copies in Lexibank's liusinitic (version 1.4) and the ASJP Database (CLDF releases 19 and 21.1). The second is the ASJP list of Wobé, a Kru language of Côte d'Ivoire, with its copy in a dataset on Hugging Face.</p>",
+  "license": "apache-2.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "textual criticism",
+    "stemmatology",
+    "critical apparatus",
+    "language data",
+    "wordlists",
+    "data provenance",
+    "low-resource languages"
+  ],
+  "notes": "The code is released under the Apache License 2.0. The documentation, the manifest, the critical apparatus, the stemmata and the other files of the case studies and the census are released under CC BY 4.0; REUSE.toml gives the licence of every path. Readings quoted from printed works in copyright are short quotations for research and are not covered by these licences.",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.16736409",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.13254682",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22957986",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.3840975",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

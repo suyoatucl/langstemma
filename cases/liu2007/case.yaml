@@ -1,0 +1,190 @@
+# Case: Liu, Wang and Bai (2007) and its digital witnesses.
+#
+# The printed book is not digitised here. liusinitic keeps tone and full
+# segments, so it stands in for the book when the ASJP transcription is
+# projected (collation liusinitic-asjp). The two digital witnesses are
+# collateral: neither is assumed to be copied from the other.
+
+schema: langstemma-case/0.1
+id: liu2007
+title: "Liu, Wang and Bai (2007): Lexibank liusinitic and the ASJP Database v21"
+work: liu2007
+
+sources:
+  liusinitic: {adapter: cldf, path: cldf/cldf-metadata.json}
+  asjp: {adapter: cldf, path: cldf/cldf-metadata.json}
+  asjp-lists: {witness: asjp, adapter: asjp-lists, path: raw/lists.txt, concept_map: asjp}
+  # The same lists in ASJP v19 (tag dated 2020-05-23): 40 items, five under earlier names.
+  asjp-v19: {witness: asjp-v19, adapter: asjp-lists, path: raw/lists.txt, concept_map: asjp}
+  # Readings checked by the author in the printed book (protocol step P8).
+  # Written with the case's own doculect ids and Concepticon ids.
+  archetype: {adapter: archetype, path: archetype/sample.csv}
+
+# Shared doculect ids. ASJP cites Liu (2007) for these nine lists, all
+# transcribed by Qibin Ran (raw/sources.csv and cldf/languages.csv of the ASJP release).
+doculects:
+  - {id: beijing,  name: Beijing,  liusinitic: Beijing,  asjp: MANDARIN_BEIJING,      asjp-v19: MANDARIN_BEIJING}
+  - {id: harbin,   name: Harbin,   liusinitic: Haerbin,  asjp: MANDARIN_HARBIN_1,     asjp-v19: MANDARIN_HARBIN}
+  - {id: guilin,   name: Guilin,   liusinitic: Guilin,   asjp: MANDARIN_GUILIN_1,     asjp-v19: MANDARIN_GUILIN,
+     note: "Identity variant: ASJP mand1415 (Mandarin), liusinitic guil1241 (Guilin Pinghua)."}
+  - {id: jixi,     name: Jixi,     liusinitic: Jixi,     asjp: HUI_XUANCHENG_JIXI_1,  asjp-v19: HUI_JIXI}
+  - {id: suzhou,   name: Suzhou,   liusinitic: Suzhou,   asjp: WU_SUZHOU,             asjp-v19: WU_SUZHOU}
+  - {id: wenzhou,  name: Wenzhou,  liusinitic: Wenzhou,  asjp: WU_WENZHOU,            asjp-v19: WU_WENZHOU}
+  - {id: loudi,    name: Loudi,    liusinitic: Loudi,    asjp: XIANG_LOUDI_2,         asjp-v19: XIANG_LOUDI}
+  - {id: nanchang, name: Nanchang, liusinitic: Nanchang, asjp: GAN_NANCHANG,          asjp-v19: GAN_NANCHANG}
+  - {id: meixian,  name: Meixian,  liusinitic: Meixian,  asjp: HAKKA_MEIZHOU_MEIXIAN, asjp-v19: HAKKA_MEIXIAN}
+
+# Concept crosswalk (protocol step P4). The two witnesses link some
+# concepts to Concepticon sets of different granularity. Found on
+# 4 November 2026 when 12 loci looked as if liusinitic lacked them.
+# The sample of the printed book (protocol step P8).
+# `langstemma archetype export` writes archetype/sample.xlsx to fill in
+# (with --lang en, archetype/sample-en.xlsx); `langstemma archetype import`
+# reads it back into archetype/sample.csv.
+archetype:
+  edition: liu2007-ed1
+  sample: archetype/sample.csv
+  # page numbers of the book, as recorded by the liusinitic editors. The raw
+  # table gives older Concepticon ids for HIT, RIVER (河), THIN and TURN, so
+  # these four are found by their English gloss.
+  pages: {source: liusinitic, path: raw/words.tsv, doculect: DOCULECT, concept: CONCEPTICON_ID,
+          page: PAGE, characters: CHARACTERS, gloss: CONCEPT}
+  # layers shown next to each locus; the first is the one that "=A" copies
+  show: ["liusinitic:Form", "asjp-lists:lists"]
+  control: {per_doculect: 1, from: liusinitic-asjp}
+  include:
+    - {doculect: suzhou, concept: "1422",
+       note: "The book prints 活 as ɦuəʔ²³_ (checked by the author); liusinitic has ɦuə²³*, without ʔ. Please give the whole form."}
+    # Second round (17 November 2026): the other Guilin forms with ɤn in
+    # liusinitic's Form. At the four loci of the first round (NOSE, ANIMAL,
+    # SEW, WIND) the book prints ɤŋ.
+    - {doculect: guilin, concept: "2", note: "Guilin ɤn: the first round found ɤŋ in the book at all four loci checked."}
+    - {doculect: guilin, concept: "156", note: "Guilin ɤn: the first round found ɤŋ in the book at all four loci checked."}
+    - {doculect: guilin, concept: "670", note: "Guilin ɤn: the first round found ɤŋ in the book at all four loci checked."}
+    - {doculect: guilin, concept: "1200", note: "Guilin ɤn: the first round found ɤŋ in the book at all four loci checked."}
+    - {doculect: guilin, concept: "1236", note: "Guilin ɤn: the first round found ɤŋ in the book at all four loci checked."}
+    - {doculect: guilin, concept: "1577", note: "Guilin ɤn: the first round found ɤŋ in the book at all four loci checked."}
+    - {doculect: guilin, concept: "1732", note: "Guilin ɤn: the first round found ɤŋ in the book at all four loci checked."}
+    # Third round (28 November 2026): loci the author checked in the book
+    # during the review, and three Beijing forms to check.
+    - {doculect: suzhou, concept: "98", note: "Checked during the review: the book prints iɪ, which A's Segments write as j ɪ."}
+    - {doculect: suzhou, concept: "778", note: "Checked during the review: the book prints iɪ, which A's Segments write as j ɪ."}
+    - {doculect: suzhou, concept: "1247", note: "Checked during the review: the book prints ȵi; A's Form has ȵ without the vowel."}
+    - {doculect: suzhou, concept: "1408", note: "Checked during the review: the book prints iɪ, which A's Segments write as j ɪ."}
+    - {doculect: wenzhou, concept: "2108", note: "Checked during the review: the book prints vu; A's Form has v."}
+    - {doculect: beijing, concept: "78", note: "Checked during the review: the book prints ᴀ; A's Form has ɑ."}
+    - {doculect: nanchang, concept: "1205", note: "Checked during the review: the book prints ɛ; A's Form has ə."}
+    - {doculect: nanchang, concept: "1392", note: "Checked during the review: the book prints ɛ; A's Form has ə."}
+    - {doculect: beijing, concept: "1202", note: "Beijing ɑ in an open syllable: the book prints ᴀ in 那 (THAT), where A's Form has ɑ. A writes ᴀ in 17 other open syllables."}
+    - {doculect: beijing, concept: "1423", note: "Beijing ɑ in an open syllable: the book prints ᴀ in 那 (THAT), where A's Form has ɑ. A writes 打 as tᴀ in HIT and HUNT but tɑ here."}
+    - {doculect: beijing, concept: "1449", note: "Beijing ɑ in an open syllable: the book prints ᴀ in 那 (THAT), where A's Form has ɑ. A writes ᴀ in 17 other open syllables."}
+    - {doculect: beijing, concept: "1435", note: "Checked with FIGHT and BIG: the book prints 打 as tᴀ here, as A's Form does."}
+    - {doculect: beijing, concept: "353", note: "Checked with FIGHT and BIG: the book prints 打 as tᴀ here, as A's Form does."}
+
+# Options of `langstemma metrics` (README, section 1.7).
+metrics:
+  pseudo_precision: {forward: liusinitic-asjp, reexpansion: asjp-reexpansion}
+  visibility: paratext/visibility.yaml
+
+# Options of `langstemma stemma` (README, section 1.6).
+stemma:
+  spec: stemma/stemma.yaml
+  # where the variants of ASJP v21.1 against liusinitic arose: already in v19, or later
+  origins: {variants: liusinitic-asjp, earlier: asjp-v19-to-v21}
+
+# Options of `langstemma report` (README, section 2.2). The excerpt of the
+# apparatus shows one locus for each kind of difference; all six were
+# checked in the printed book (archetype/sample.csv).
+report:
+  # The figure of variant types by edge, drawn by `langstemma report`.
+  # The edge from the book to A's Form is left out: its 80 loci were chosen
+  # for checking, mostly because the first pass doubted them, so its shares
+  # are not those of a random sample.
+  figure:
+    heading: "Liu, Wang and Bai (2007)"
+    edges:
+      - {collation: liusinitic-form-to-segments, label: "A: Form → Segments"}
+      - {collation: liusinitic-asjp, label: "A Segments vs B v21.1"}
+      - {collation: asjp-lists-to-form, label: "B: list file → CLDF Form"}
+      - {collation: asjp-reexpansion, label: "B: Form → Segments (BIPA)"}
+  excerpt:
+    collations: [archetype-liusinitic, liusinitic-asjp]
+    layers: ["archetype:printed", "liusinitic:Form", "liusinitic:Segments", "asjp-lists:lists"]
+    sigla: {"archetype:printed": Book, "liusinitic:Form": "A Form", "liusinitic:Segments": "A Segments",
+            "asjp:Form": B, "asjp-lists:lists": B}
+    legend: "Book: Liu, Wang and Bai (2007). A Form and A Segments: two layers of Lexibank liusinitic v1.4. B: ASJP v21.1, in ASJP code."
+    loci:
+      - {doculect: meixian, concept: "1408", comment: "A designed change only: ASJP code leaves out the tone (TD)."}
+      - {doculect: guilin, concept: "1221", comment: "A's Form writes the book's ɤŋ as ɤn, as it does in all 11 Guilin forms where it has ɤn (a habit of the digitisation); B agrees with the book."}
+      - {doculect: wenzhou, concept: "2108", comment: "A typing error in A's Form, kept in its Segments; B agrees with the book."}
+      - {doculect: suzhou, concept: "778", comment: "A's Segments write the book's iɪ as j ɪ by the editors' rule, a loss in an upstream layer (UL); B keeps the vowel."}
+      - {doculect: beijing, concept: "1335", comment: "A copies an apparent error of the book; B emends it."}
+      - {doculect: beijing, concept: "1205", comment: "B adds the suffix 头 (th3u), a variant of its own made after v19, where the list reads like the book; the book and A have 舌 alone."}
+
+concept_crosswalk:
+  - {source: liusinitic, from: "2648", to: "1040", note: "liusinitic HAIR (HEAD); ASJP HAIR"}
+  - {source: liusinitic, from: "658", to: "2108", note: "liusinitic RAIN (PRECIPITATION); ASJP RAIN"}
+  - {source: liusinitic, from: "1410", to: "3626", note: "liusinitic KNOW (SOMETHING); ASJP KNOW"}
+
+collations:
+  - id: liusinitic-asjp
+    upstream: {source: liusinitic, layer: Segments}
+    downstream: {source: asjp, layer: Form}
+    scribe:
+      preset: asjpcode-forward
+      conventions: [scribes/qibin-ran.yaml]
+    note: "Projects the fuller witness into ASJP code to separate designed loss and transcriber habits from other variants. The downstream is the CLDF Form of v21.1 (561 loci); the apparatus codes this comparison."
+
+  # The same scribe model against B's first transcription, the list file of
+  # v19 (360 loci). It gives the measures of the stemma edge from the book to
+  # v19; it is not coded in the apparatus.
+  - id: liusinitic-asjp-v19
+    upstream: {source: liusinitic, layer: Segments}
+    downstream: {source: asjp-v19, layer: lists}
+    scribe:
+      preset: asjpcode-forward
+      conventions: [scribes/qibin-ran.yaml]
+    apparatus: false
+    note: "Counts only. The conventions were found in the later lists (v21.1), so they may fit v19 less well."
+
+  - id: asjp-v19-to-v21
+    upstream: {source: asjp-v19, layer: lists}
+    downstream: {source: asjp-lists, layer: lists}
+    scribe: {identity: true}
+    apparatus: false
+    note: "The nine lists in ASJP v19 (CLDF release of 2020) against ASJP v21.1 (CLDF release of 2026, database version 21 of 2025): the transcriber's own revisions. Kept out of the apparatus until the author decides whether to code them."
+
+  - id: asjp-lists-to-form
+    upstream: {source: asjp-lists, layer: lists}
+    downstream: {source: asjp, layer: Form}
+    scribe: {identity: true}
+    note: "From ASJP's own list file to the CLDF Form column."
+
+  - id: asjp-reexpansion
+    upstream: {source: asjp, layer: Form}
+    downstream: {source: asjp, layer: Segments}
+    scribe:
+      profile: {source: asjp, path: etc/orthography.tsv}
+    note: "Re-expansion of ASJP code into BIPA by Lexibank's orthography profile."
+
+  - id: archetype-liusinitic
+    upstream: {source: archetype, layer: printed}
+    downstream: {source: liusinitic, layer: Form}
+    scribe: {text: scribes/archetype-to-value.yaml}
+    note: "From the printed book to liusinitic's Value (= Form). The only regular change is the underline written as *; everything else is a variant of the digitisation."
+
+  - id: archetype-liusinitic-segments
+    upstream: {source: archetype, layer: printed}
+    downstream: {source: liusinitic, layer: Segments}
+    scribe:
+      chain:
+        - {text: scribes/archetype-to-value.yaml}
+        - {text: scribes/liusinitic-segments.yaml}
+    apparatus: false
+    note: "From the printed book to liusinitic's Segments through the editors' rules: shows whether the Segments, where they differ from the Form, agree with the book. Kept out of the apparatus: its variants are those of archetype-liusinitic and liusinitic-form-to-segments taken together."
+
+  - id: liusinitic-form-to-segments
+    upstream: {source: liusinitic, layer: Form}
+    downstream: {source: liusinitic, layer: Segments}
+    scribe: {text: scribes/liusinitic-segments.yaml}
+    note: "Inside liusinitic: from the Form column to the Segments column. The text rules state the editors' regular changes (sandhi values, the mark *, erhua, glides, BIPA symbols); what they leave is a variant between the two layers."

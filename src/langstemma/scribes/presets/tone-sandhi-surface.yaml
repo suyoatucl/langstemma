@@ -1,0 +1,15 @@
+# Keep the sandhi value, drop the citation tone (text rules).
+kind: text
+id: tone-sandhi-surface
+version: "0.1.0"
+title: "Citation tone dropped, sandhi value kept"
+basis: >-
+  For tones written as citation value, a minus sign and the value in
+  context (³⁴¹⁻³³), this scribe keeps the value in context (³³).
+classes:
+  T: "⁰¹²³⁴⁵"
+rules:
+  - id: sandhi
+    regex: "{T}+[⁻-]({T}+)"
+    out: '\1'
+    type: TS

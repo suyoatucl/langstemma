@@ -1,0 +1,19 @@
+# Downloaded third-party data (fetched from witnesses/manifest.lock.yaml)
+cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors and systems
+.DS_Store
+.idea/
+.vscode/

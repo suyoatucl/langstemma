@@ -1,0 +1,101 @@
+# Exceptions found when the matches of census.yaml were checked by hand.
+#
+# Drafted by the author and checked by DeepSeek-V4-Pro (first pass), 2026-11-04; reviewed by the author, 2026-11-29.
+# Method:
+# - every matched entry that lacks the group's marker was read;
+# - for entries with the marker, the distinct author and title strings of
+#   each group were read (Koelle 2, Liu 1, Beida 1, Wiktionary 4, WOLD 19,
+#   Grierson 16);
+# - for IDS and WOLD, the text before and after the database citation was
+#   read for every entry; for NorthEuraLex and ABVD, the text after the
+#   database URL (only access dates);
+# - every pointer that leads to a language with another Glottocode was
+#   looked up and given a reason (section "pointer").
+
+checked_by: DeepSeek-V4-Pro (first pass)
+reviewed_by: the author
+reviewed_on: 2026-11-29
+date: 2026-11-04
+
+# Remarks that do not change a decision:
+# - HOKKAIDO_AINU (NorthEuraLex) cites Batchelor (1905), Hattori (1964) and
+#   the NorthEuraLex page of the source Hattori 1964, not a language page,
+#   with the access date of the other NorthEuraLex lists (2020-01-27). It is
+#   kept in the group; its pointer is empty.
+# - TAI_KHUEN cites "The Intercontinental Dictionary Series, compiled by
+#   Ilya Peiros", without the usual form of the citation. Kept.
+
+# The pattern matched, but the list does not come from the group's source.
+exclude:
+  BHATRI: "Mahapatra (2002), Orissa, in the new Linguistic Survey of India (Language Division, Office of the Registrar General). Not Grierson."
+  RELI: "Mahapatra (2002), as for BHATRI. Not Grierson."
+  WARLI: "Ahirwal (2003), Dadri and Nagar Haveli, Linguistic Survey of India: Special Studies (new series). Not Grierson."
+
+# The list cites the group's source and at least one other source.
+combined:
+  CHIRU: "Singh (2007), Chiru Grammar (doctoral dissertation), and Grierson (1904), LSI III(III)."
+  HALABI: "Singh (1972), Survey of Halabi in Madhya Pradesh, a census monograph, and Grierson (1905), LSI VII."
+  MACUSHI: "Carson (1982), dissertation on Makuxi; the IDS Macushi dictionary (2015); Sergio Meira, fieldnotes."
+  WAIWAI_2: "The IDS Wai Wai dictionary (2015) and Sergio Meira, fieldnotes."
+  SHIRISHANA: "Migliazza (1960), a Yanam word list in AILLA, and the IDS Ninam dictionary (2015)."
+  TUYUCA_2: "Tamayo (1988), a printed Tuyuca dictionary, and the IDS Tuyuca dictionary (2015)."
+  BELLA_COOLA: "The IDS Bella Coola dictionary and Nater (1990), A concise Nuxalk-English dictionary."
+  HAIDA: "The IDS Northern Haida dictionary and Lachler (2010), Dictionary of Alaskan Haida."
+  MASHCO_PIRO: "The IDS Mashco Piro dictionary, an anonymous ILV word list (1979), Matteson (1965) and Nies (1986)."
+  TLINGIT: "The IDS Tlingit dictionary and Edwards (2009), Dictionary of Tlingit."
+  SELICE_ROMANI: "The WOLD Selice Romani vocabulary and Viktor Elšik, personal communication (2023)."
+  MANX: "Wikipedia (Manx language, vocabulary) and Wiktionary (Celtic Swadesh lists)."
+
+# The source statement has a slip: it names or points to another language.
+statement:
+  KALMYK_2: "The URL names the NorthEuraLex page of Veps (vep), not Kalmyk (xal)."
+  RUSSIAN_2: "The URL names the NorthEuraLex page of Romanian (ron), not Russian (rus)."
+  TATAR_2: "The URL names the NorthEuraLex page of Tamil (tam), not Tatar (tat)."
+  KUNZA: "The title is the IDS Kunza dictionary (contribution 308), but the URL names contribution 208, Hittite."
+  AYTA_AMBALA: "The URL names ABVD 1267, Ayta Mag-indi; Ayta Ambala is 1263."
+  AYTA_MAG_ANCHI: "The URL names ABVD 1267, Ayta Mag-indi; Ayta Mag-anchi is 1264."
+  BAHONSUAI: "The URL names ABVD 877, Bungku (Landawe); Bahonsuai is 875."
+  TARIFIT_GUELAIA: "The title says 'Hawaiian, in WOLD'; the author and the URL (vocabulary 6) are those of the Tarifiyt Berber vocabulary."
+
+# Why a pointer leads to a language with another Glottocode.
+#   granularity:     the same language at another level of Glottolog (dialect or language)
+#   identity:        the two datasets give the same data to different varieties
+#   no-glottocode:   the ASJP list has no Glottocode (ancient or reconstructed languages)
+#   not-in-version:  the identifier is not in the pinned version of the other dataset
+#   slip:            see section "statement"
+pointer:
+  BURIAT_RUSSIA_2: "not-in-version: the URL uses bxr; NorthEuraLex v4.1 lists Buryat as bua."
+  KALMYK_2: "slip"
+  LATVIAN_2: "granularity: Standard Latvian and Latvian."
+  OSSETIAN: "granularity: Iron Ossetian and Modern Ossetic."
+  RUSSIAN_2: "slip"
+  TATAR_2: "slip"
+  ANDI_MUNI: "granularity: Andi and its Muni dialect."
+  ARAMAIC_ANCIENT: "no-glottocode"
+  AVAR_ANDALAL: "granularity: Avar and its Andalal dialect."
+  AVAR_ANTSUKH: "granularity: Avar and its Antsukh dialect."
+  AVAR_BATLUKH: "granularity: Avar and its Batlukh dialect."
+  AVAR_HID: "granularity: Avar and its Hid dialect."
+  AVAR_KARAKH: "granularity: Avar and its Karakh dialect."
+  AVAR_ZAKATALY: "granularity: Avar and its Zakataly dialect."
+  HAIDA: "identity: ASJP gives Southern Haida; the sources (IDS Northern Haida, Lachler's Alaskan Haida) are Northern Haida."
+  KHORAT_THAI: "identity: ASJP gives Thai; Lexibank gives the IDS Korat variety the code of Southern Thai."
+  KUBA_LEZGI: "granularity: Lezgian and its Quba dialect."
+  KUNZA: "slip"
+  LANGJIA_BUYANG: "identity: ASJP gives Baha Buyang; Lexibank gives the IDS Langja Buyang the code of E'ma Buyang."
+  LENGUA_2: "granularity: Enxet Sur (Southern Lengua) and Lengua."
+  NORTH_MARQUESAN: "identity: ASJP gives North Marquesan; Lexibank gives the IDS Marquesan the code of South Marquesan."
+  POLCI: "no-glottocode"
+  PROTO_AUSTRONESIAN: "no-glottocode"
+  PROTO_POLYNESIAN: "no-glottocode"
+  SAGADIN_TSEZ: "granularity: Tsez and its Sagada dialect."
+  SANAPANA_ENLHET: "identity: ASJP gives Enlhet Norte; Lexibank gives the IDS Sanapaná (Enlhet dialect) the code of Sanapaná."
+  TOKITIN_KARATA: "granularity: Karata and its Tokitin dialect."
+  AUHELAWA_2: "not-in-version: ABVD v0.3 has no language 1460; 'Auhelawa there is 294."
+  AYTA_AMBALA: "slip"
+  AYTA_MAG_ANCHI: "slip"
+  BAHONSUAI: "slip"
+  BUNGKU_LANDAWE: "granularity: Bungku and its Landawe variety."
+  CALUYANUN_SEMIRARA: "granularity: Caluyanun and its Semirara variety."
+  INONHAN: "granularity: Inonhan and its Dispoholnon variety."
+  SELICE_ROMANI: "granularity: Central Romani and West Slovakian Romani (Selice)."

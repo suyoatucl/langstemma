@@ -1,0 +1,11 @@
+# Sound classes from CLTS (system 'asjp').
+kind: soundclass
+id: soundclass-asjp
+version: "0.1.0"
+title: "ASJP sound classes as defined in CLTS (Brown et al. 2008)"
+system: asjp
+drop: [tone]
+basis: >-
+  CLTS sound-class system 'asjp' (the version pinned in the lock file).
+  Each segment is written as its class; tones are dropped. Strings without
+  spaces are split into the longest sounds that BIPA knows.
